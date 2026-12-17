@@ -1,14 +1,19 @@
 {
   "format": "PUBLI_ASISTENTE_REVOCATIONS_V1",
   "app_id": "com.aharen.publiasistente",
-  "revision": 6,
-  "generated_at": "2026-12-17T16:02:19Z",
+  "revision": 7,
+  "generated_at": "2026-12-17T16:08:03Z",
   "revoked": [
     {
       "license_id": "PA-000002",
       "device_pub_sha256": "3ef5855a700daeb6e7d1454d9852bd5c79cd0d2cf40d1c3d8f452624584f24e7",
       "revoked_at": "2026-12-17T05:43:52Z"
+    },
+    {
+      "license_id": "PA-000003",
+      "device_pub_sha256": "3ef5855a700daeb6e7d1454d9852bd5c79cd0d2cf40d1c3d8f452624584f24e7",
+      "revoked_at": "2026-12-17T16:08:03Z"
     }
   ],
-  "signature": "vbjtivHCu+lmUE7cNolcrCDZLD5Yshpj8LJkB5Vo1dGWfHO5waMXlJsKAg3pxJVbPe+r6blXcZ2cAyaoV9clCQzA+em0Tl1E0QIKjy9nxYa/SSMnTYTnA+FYGdyCwNFNP6sEsAYQnZGkdBVRMu7gh1ILcHUtndBp2/ngUx9T0JraiD3u0yrgv39oiEtrmFP/cJV/ne1+oyM2V1IbG/49lnm/nAmSRJ9h1eT8RVKD6uM881HL7UK0w1pYeKxJGzj+FqEEjfJfSY7rNIJmVKnEVPmOsASGUuSnqctP2amqi9LtFCvlPlFA1pxUllZecK2YKMLa9QgqgaH1ySm2D5R98w2wgM3LtOkearjhoyToRGu1Jf2FVKepl+SldgfihZqFfE+/BoLC43Sxj3kW0eC89pLd7NgM70oLx3n5Q8RO9jKL+cRrij+cVtQE4E+YoPxSl4T81Loc0AtaPO9xx2c01g4QdhTrLeVGxcVj885Ta1DQaCOpdeQ07W9utlpfInzX"
+  "signature": "OrQYFRzIyhu8m+MSpKHvYKynguEELCD3lISQ2seKb+S0Va0zeplY7ai78Xyti6GKUvZMEMM9sNPOKU53IgUDnHdxGkWAhqzNS7afDlzQ/Nq2fAn0WTZGZT/2W4XjfhmXjXljOS7Ee3lKEiiU/M9BqoXfVmmNoSHTVMov10COCdtWB9vT2Lr5Lc2lZsBbWPB+gQAQepL7rwKzlSkuzTYstxgf2A92rzbrAF7kE//vlp4ccBFwqAzTTErWGVaZhI8G32Zfc3RM6oR6GXDTBjdVqKDwxMpAUp1CNNa9YvABFm+nt+iKQB7HuFy4lJ88OylTHYklss6k2D8D2U+vy5LmW243EXsgMAb1hPXDJ3gIPPoFbWe8F/2vz3dNENh6ZnxMyN8aBUR8/j+Kc+K5kf6GRSpP03kTxTJHCm4CjzEL4hpmC0m5LtlOJqnrE3dMHv70GlsM1W90IqHbdb89KVv9PdftvjBHZK9HwHD06DGZYWnq0R57Psr7+km6ALofQHVb"
 }
