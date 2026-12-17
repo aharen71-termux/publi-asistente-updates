@@ -1,9 +1,9 @@
 {
   "license_format": "PUBLI_ASISTENTE_LICENSE_ONLINE_V1",
   "app_id": "com.aharen.publiasistente",
-  "license_id": "PA-000003",
+  "license_id": "PA-000004",
   "device_pub_sha256": "3ef5855a700daeb6e7d1454d9852bd5c79cd0d2cf40d1c3d8f452624584f24e7",
-  "issued_at": "2026-12-17T06:02:23Z",
-  "expires_at": "",
-  "signature": "fb0rn42nUeqiBCxrGoXj6sjOiLf5BJrWoDKR7KbrDlTslRUw04IKxwGhXZ/R306vRQXkaIIqlEdritZYxDPk76Ak8A2yV82fkh/feFJCg2RtPHgs67DY4wo4BTWNYD6GDMGg+GzFmOiihct0jbgDLYLYDccxLPAUHGJuVdFiYv+pixRF1wvjhlcpjeT+cmSjsqsmtt8l1XdM58bDL8sXhE3Fjx5f6dKbEZBfE0mezP6CDwOkliIsJJoRhTrI5D1ZOZhaeSP0HFzucKqEAewY2xehrYMCAN/LoJaLHrIynkm4rLPucgR9CF+9hXaoZonPNzM0xFk4YpHCSIspHN4Q77P/D+M0u9XWcP4eWF4fdnrhUW9bXTfVFTwbg++4KtNQcDFDV68UcfmwvsbpVJqlCm7yutL8o8ZzFLwsvRKG5g9RBsEtt+BHmQ/crB0v95MSH5t+oNfbH9+YK6VsSSSCSXq6xSTre4QOy47zUfrJYHHbLFOec6mUG8GllKcR0PG+"
+  "issued_at": "2026-12-17T16:10:18Z",
+  "expires_at": "2026-12-24T16:10:17Z",
+  "signature": "xezjlMF1lmjXE76Pxd6M+9tLNtp6nVLri16J7hkwsCgL/NmOmLpkCn5U0NKbAMgr+nUqXVaCTR1ewVSYI/hBcdZTsvAhClCiHXM8USsLY0KmeuUZzzWCaEjKEwLa9sLdgimAnN4mz5GlJesyIek9FNQSMDaKxoC/uJzs7x3MBIhe8A7vuvEXOoGR4PXfDoKdid9WGrd9muqPZEnkmdyS4NNgIgoUVYpwRWJ1++zQZ+/z/8ttT8uJms3tKHOAFlG1moFDraqK3ZRSp4u8D/+S56Zqa/ogID4gncWoPp0cUQ5NVInzIuID3rIuQ7K7/EdwMncnl3hE/XEdZ5B3xHAPPycky9lh0U7l2xKvZ0Zoo+XbjZuRs7i23hDyinJSHNBostcelQYQDHMSQWtgTblG/7C2Yar5HJMl7dw2C/vAvFBylU9BCUWZodYRUqKz5I7I+bIQN41wJjxaIyRgB+Fl4W+No8K8wXmTyJ7ZI0aJ5zgXhkKYGFmbr6cJCYNFqR09"
 }
