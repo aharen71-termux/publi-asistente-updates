@@ -1,0 +1,10 @@
+{
+  "app_id": "com.aharen.publiasistente",
+  "version_name": "0.7.0",
+  "version_code": 11,
+  "published_at": "2026-12-17T03:35:30Z",
+  "apk_link": "https://mega.co.nz/#!ijRXDZDY!BhOtQiUVcVXA1AGTcehOeydcNOhrFrQ8jjIXsCPOslw",
+  "apk_sha256": "7861aea0f4f396b863d4286dab482d82da2d5992f94678defccc4b6e30427dd9",
+  "changelog": "PUBLI ASISTENTE 0.7.0\n\n- Nuevo sistema de actualizaciones: GitHub publica el manifiesto version.json y MEGA conserva las APK versionadas.\n- El manifiesto continúa firmado con la clave RSA privada del administrador.\n- La aplicación obtiene version.json desde raw.githubusercontent.com y descarga la APK desde su enlace público de MEGA.\n- Verificación de firma del manifiesto y SHA-256 de la APK antes de instalar.\n- Se conserva el almacenamiento local de grupos, referencias, frases, historial y licencia.\n\nCreado por Gerardo Jiménez, alias Jerry.\nJerry, como me llama Dorley.",
+  "signature": "cLYXgzMAS8GKlWl/KrjkACiJMDOODEg9xB1LycP6AelDSg+B4hREqQWPr6Oi7OGAjXQ46PQ2ywxijHl976PAQrP46VC2NhNOoX4rqaiTZfiz1WUBPTRJLQfe1qfSpKM1iyU6u9cbOwtRJV80EwEdvP+hmJZCQvvV1B8qWTcJ8nLIyE7vng7e44tGtd67cnEDMjBNqvYdHFz/HDOSpOkOVfUr+gnYUbc03fj2iLJ/4TA9DgcQCR9tVHype3dGTqVmCoH01RHcMM5fUfMwioMqUeVanPzL6rNkzQ3Xm2/OWPqa85wveA2rPdU/BOXKVwqMK5U3GQaaOSwlzLZnt27ptiianUO4cp8u7aI+ctrZe9Rx/2u1IPyHHebByOAZVfQ/yYdxnP/rb9Ex9knB9AynFFhK2LkupGR+fGzkfcLzEyr6Of1DBoDqNnP5pDTAgtghqXt0EFQg2KuP/I9jAtlWcfg13l91FCcqkFFx2ytujbIYguWFL/JC+1IftLhad5+m"
+}
