@@ -1,10 +1,10 @@
 {
   "app_id": "com.aharen.publiasistente",
-  "version_name": "0.7.2",
-  "version_code": 13,
-  "published_at": "2026-12-17T04:05:54Z",
-  "apk_link": "https://mega.co.nz/#!f3QjVTrY!WuPmtwTgt27RkmQw1RwG024SUchrzj_Qz6Q31O88DHM",
-  "apk_sha256": "75d3bc344f6ff17f1e83799e950fd6a10f55ffde080af1dc4ca908aa0b2154fb",
-  "changelog": "PUBLI ASISTENTE 0.7.2\n\n- Corrección de descarga de APK desde MEGA: se solicita explícitamente una URL HTTPS mediante el parámetro SSL de la API.\n- Se rechazan URLs de descarga sin cifrar y servidores fuera del CDN oficial userstorage.mega.co.nz.\n- No se habilita tráfico HTTP global en la aplicación; se mantienen la verificación de firma RSA y SHA-256.\n- Se conserva el rediseño de cabecera de la versión 0.7.1 y todas las funciones de grupos, tandas, frases, referencias, resultados y actualizaciones GitHub + MEGA.",
-  "signature": "TEM9TS1V4FlwJGecIdhp4sSkxsGVYPq0KlS/CdkEgoBf+qJO12gFbWxC+/1VYzaZV7lfPQYcHoitwrtWQzYtPnQzxydVJJFY+JlRMr32i3VaPcYspaD8fpUTRjm3OuOlR42IQQ+U002KMwWAHctqdQ32wf7nOlCHoq8E+7f4frz/nKKlUcSPl2mbMy717O6oSuXlz7ejIPl7hyW9q+BlcZGOmy1CgLekYtp1WU6yDf6mUb+dD4i1QCVWHyYb7b29EvVvMDPgzozpvHj8DqZmJjK6Pvt6/YU6S4UQbyZ2COszjiWS8ohncRhsN3CUB3WGzGUrvSsjHpfv2toJzg6e7o1JL2DHxiqifyx5HKq56OhB7hHMulN/frerClnVqOAWrJcaOeDG4nPP7wabq6R21IGUZrRxU3jLNaztA1aen1MllccUQULN5kW1fVr2bhIKGHF0gYRH0Gu5QVP81rd5MDZPgrb4Gim4DxOtUEaDFj/OdEajV3Kcrscv++TcjGmo"
+  "version_name": "0.8.0",
+  "version_code": 14,
+  "published_at": "2026-12-17T04:54:36Z",
+  "apk_link": "https://mega.co.nz/#!r3BkDCha!aicyywc8jR8uYEYC4gCE-jOpMH5xq_1HGH-f2LS6OSY",
+  "apk_sha256": "9220c176df0da934c7fb000006244c349b4c34137185c9bd724fd96d6c76f679",
+  "changelog": "PUBLI ASISTENTE 0.8.0\n\n- Licencias temporales (7, 30, 90, 180, 365 días y duración personalizada) y permanentes.\n- Las licencias V2 incluyen expires_at dentro de la firma RSA; se conservan las licencias V1 existentes como permanentes.\n- Nuevo manifiesto licenses_revocations.json, firmado con la clave maestra y publicado en GitHub desde Termux.\n- La APK verifica revocaciones al iniciar y cada 15 minutos en primer plano.\n- Gracia de hasta 24 horas con el último manifiesto firmado cuando GitHub no está disponible.\n- Las actualizaciones APK continúan distribuyéndose desde MEGA y version.json desde GitHub.\n- Se conservan datos locales, grupos, referencias, frases, resultados, historial, tandas y el flujo de publicación manual.",
+  "signature": "F3qXuFyhbCOHHYf64x6Yf9triEYdOXAb8CcEDbZT/1P9ACKjVd2ufhy2t+HnNGiK3McNk2jX6+n02xVo8k6rNvMBMua9ZlA6S4TX3QBo/XJm7sgWi+3D1yUeCpWvZEI428U8kXUFT18G7xPWp9VGRFhOlFl9BFpHAHNHQUUYLVSQxKJmDMgoNSltaL1Lqijdf2QsjRk1hyW8pV7ai4tUFOYbOrKprzit3z7hEHaJmOKhEy2sTFWxNgyCUCBbskt37+FMWOeva7df827cIi/6Alg8J1ZnJSFmokEfavR0DsZ3kgy+cjwQmxbcG07GqXdmalKg5sLyUMuabF8P/PyzlcfSsAHC9oRAufsmMA73mGrxQAZuQTFtlYbLQxRiCpjHDkXxRXaMyDeI+44JXy1qNbbcD7H7nRo1tdt8IXSsTRw+oWph64LBDUQlX8XZA2umavJUCX5+jUYclgHquDq6fbQOj1HRU+spGmJR0SOP233BcxOTrQgoLfp1lCVCqUoQ"
 }
