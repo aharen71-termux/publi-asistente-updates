@@ -1,10 +1,10 @@
 {
   "app_id": "com.aharen.publiasistente",
-  "version_name": "0.7.0",
-  "version_code": 11,
-  "published_at": "2026-12-17T03:35:30Z",
-  "apk_link": "https://mega.co.nz/#!ijRXDZDY!BhOtQiUVcVXA1AGTcehOeydcNOhrFrQ8jjIXsCPOslw",
-  "apk_sha256": "7861aea0f4f396b863d4286dab482d82da2d5992f94678defccc4b6e30427dd9",
-  "changelog": "PUBLI ASISTENTE 0.7.0\n\n- Nuevo sistema de actualizaciones: GitHub publica el manifiesto version.json y MEGA conserva las APK versionadas.\n- El manifiesto continúa firmado con la clave RSA privada del administrador.\n- La aplicación obtiene version.json desde raw.githubusercontent.com y descarga la APK desde su enlace público de MEGA.\n- Verificación de firma del manifiesto y SHA-256 de la APK antes de instalar.\n- Se conserva el almacenamiento local de grupos, referencias, frases, historial y licencia.\n\nCreado por Gerardo Jiménez, alias Jerry.\nJerry, como me llama Dorley.",
-  "signature": "cLYXgzMAS8GKlWl/KrjkACiJMDOODEg9xB1LycP6AelDSg+B4hREqQWPr6Oi7OGAjXQ46PQ2ywxijHl976PAQrP46VC2NhNOoX4rqaiTZfiz1WUBPTRJLQfe1qfSpKM1iyU6u9cbOwtRJV80EwEdvP+hmJZCQvvV1B8qWTcJ8nLIyE7vng7e44tGtd67cnEDMjBNqvYdHFz/HDOSpOkOVfUr+gnYUbc03fj2iLJ/4TA9DgcQCR9tVHype3dGTqVmCoH01RHcMM5fUfMwioMqUeVanPzL6rNkzQ3Xm2/OWPqa85wveA2rPdU/BOXKVwqMK5U3GQaaOSwlzLZnt27ptiianUO4cp8u7aI+ctrZe9Rx/2u1IPyHHebByOAZVfQ/yYdxnP/rb9Ex9knB9AynFFhK2LkupGR+fGzkfcLzEyr6Of1DBoDqNnP5pDTAgtghqXt0EFQg2KuP/I9jAtlWcfg13l91FCcqkFFx2ytujbIYguWFL/JC+1IftLhad5+m"
+  "version_name": "0.7.1",
+  "version_code": 12,
+  "published_at": "2026-12-17T03:58:49Z",
+  "apk_link": "https://mega.co.nz/#!3rQA0IIJ!bYKtaHv-s5lTIsI1VR-IHA1Kccc1VokJCN-ecRMY3q0",
+  "apk_sha256": "89ebe7ce48086b085ce9c8f3bd1de5aee3ffa8dda4449b5ff485070ae7085193",
+  "changelog": "PUBLI ASISTENTE 0.7.1\n\n- Rediseño de la cabecera de inicio: logo más compacto, marco integrado y mejor alineación del nombre y subtítulo.\n- Corrección de márgenes edge-to-edge para evitar que la barra de estado se superponga al contenido.\n- Se conservan las funciones de grupos, tandas, frases, referencias, resultados y actualizaciones GitHub + MEGA.",
+  "signature": "WQJiMK3B3FbSNu7m4dOB6Tg9KmvCYsZAoZYUB1/RRQ2eq9pLUC9NddOyojCLHkHpb9mRVQywz7iqDO/Hu6gjuDIEMZtUGyB7VKOLnmPVB5qWJ8v55uaWBdFiHMQK7x81feN65fik+0IpJKsqHY57clvBi7jmNhSM3A7GPSbL5Qqvhz707zMUPuPc/UVcgeTT9SFSF4SqVTGawVhHybkyuKqxbdS0jNAiiI+dMPxVmfpDiFVnSC4F7/OxxDFnSey4YF84I04bXRrL5UQJCdiSXjBaFXQjP+3QjnfF0jIEkQxBDDojKIHOlW2gOIioVPcbyG/dByVv5E903KRlnYGMXoXMoLRqHFPVOMxJYC1pqq5mhxAipl1bGO3sfxrni6ylt25rQXkdI0Di9UhZxc5CWgJceq8mfv6+D+EbX93dEwjwz0eWBtEaQDY5rudQTpQH8/dbnNtnNuB8e+xJVyci+j4lyrZkxj9Yc4W5IpGd2/3LJE2QeOoPUqlBfNbO1r2m"
 }
