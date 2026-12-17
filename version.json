@@ -1,10 +1,10 @@
 {
   "app_id": "com.aharen.publiasistente",
-  "version_name": "0.8.0",
-  "version_code": 14,
-  "published_at": "2026-12-17T04:54:36Z",
-  "apk_link": "https://mega.co.nz/#!r3BkDCha!aicyywc8jR8uYEYC4gCE-jOpMH5xq_1HGH-f2LS6OSY",
-  "apk_sha256": "9220c176df0da934c7fb000006244c349b4c34137185c9bd724fd96d6c76f679",
-  "changelog": "PUBLI ASISTENTE 0.8.0\n\n- Licencias temporales (7, 30, 90, 180, 365 días y duración personalizada) y permanentes.\n- Las licencias V2 incluyen expires_at dentro de la firma RSA; se conservan las licencias V1 existentes como permanentes.\n- Nuevo manifiesto licenses_revocations.json, firmado con la clave maestra y publicado en GitHub desde Termux.\n- La APK verifica revocaciones al iniciar y cada 15 minutos en primer plano.\n- Gracia de hasta 24 horas con el último manifiesto firmado cuando GitHub no está disponible.\n- Las actualizaciones APK continúan distribuyéndose desde MEGA y version.json desde GitHub.\n- Se conservan datos locales, grupos, referencias, frases, resultados, historial, tandas y el flujo de publicación manual.",
-  "signature": "F3qXuFyhbCOHHYf64x6Yf9triEYdOXAb8CcEDbZT/1P9ACKjVd2ufhy2t+HnNGiK3McNk2jX6+n02xVo8k6rNvMBMua9ZlA6S4TX3QBo/XJm7sgWi+3D1yUeCpWvZEI428U8kXUFT18G7xPWp9VGRFhOlFl9BFpHAHNHQUUYLVSQxKJmDMgoNSltaL1Lqijdf2QsjRk1hyW8pV7ai4tUFOYbOrKprzit3z7hEHaJmOKhEy2sTFWxNgyCUCBbskt37+FMWOeva7df827cIi/6Alg8J1ZnJSFmokEfavR0DsZ3kgy+cjwQmxbcG07GqXdmalKg5sLyUMuabF8P/PyzlcfSsAHC9oRAufsmMA73mGrxQAZuQTFtlYbLQxRiCpjHDkXxRXaMyDeI+44JXy1qNbbcD7H7nRo1tdt8IXSsTRw+oWph64LBDUQlX8XZA2umavJUCX5+jUYclgHquDq6fbQOj1HRU+spGmJR0SOP233BcxOTrQgoLfp1lCVCqUoQ"
+  "version_name": "0.8.1",
+  "version_code": 15,
+  "published_at": "2026-12-17T05:16:54Z",
+  "apk_link": "https://mega.co.nz/#!amoVTQAD!BYlAeU2KmOkVfNoGSrdfEwNRSr88FoFhJYFhiSVP0bA",
+  "apk_sha256": "dea6482c599edb15a348cacc86e60205f7cdc665cd88ca6ab0218a454eb182cb",
+  "changelog": "PUBLI ASISTENTE 0.8.0\n\n- Licencias temporales (7, 30, 90, 180, 365 días y duración personalizada) y permanentes.\n- Las licencias V2 incluyen expires_at dentro de la firma RSA; se conservan las licencias V1 existentes como permanentes.\n- Nuevo manifiesto licenses_revocations.json, firmado con la clave maestra y publicado en GitHub desde Termux.\n- La APK verifica revocaciones al iniciar y cada 15 minutos en primer plano.\n- Gracia de hasta 24 horas con el último manifiesto firmado cuando GitHub no está disponible.\n- Las actualizaciones APK continúan distribuyéndose desde MEGA y version.json desde GitHub.\n- Se conservan datos locales, grupos, referencias, frases, resultados, historial, tandas y el flujo de publicación manual.\n\n\n0.8.1 — Activación en línea desde GitHub sin transferencia del archivo .palic.",
+  "signature": "k2MpxWTRYG9cBAezk5HwB01xs6Y+RbFI65DGNsMLZ7K5KZhXpFWDpREFxQl/1G9X6k68rcUcGYKhihBM/LZdrH2Wo7e4+TzDx0qEazymhN73mn3eIev6LTidXEelOmiqw/2BD1pdVzyVyN/6+pPrLBiW21CNdzKpkn4ed3BwgnKTbX6g42Gc38Uc+lbaQBZhXqY7hKqA636wTiaTwFiZ/S7fLnpKfBkL9mRjadK0+GrDrnWVm16Lv/0gH1iF3cVZv38YKrl7zNTX/rIeZSJOdtmFhkThTEkOrWzA6AC1yC+tpQZ8XE0J2NQLnvXdG2+b3yXEcrjhrOkYdwkO0SrTDMAZ6hj4jLhwi9Os/bGBzNuI0zfXsl1VQ3Vd5YI1vResfsAJX88ZOalypx8Z/gWHQNcAScbambXJNA/V08ypl1lssFsY0IxdNxsKkw1GGEDHIBOo89Au/Z0K8FJeLDf6mKg19xjKgoLCkG1PlAb8np5qz9yU6aX1vgMYGmgkO7hX"
 }
