@@ -1,10 +1,10 @@
 {
   "app_id": "com.aharen.publiasistente",
-  "version_name": "0.7.1",
-  "version_code": 12,
-  "published_at": "2026-12-17T03:58:49Z",
-  "apk_link": "https://mega.co.nz/#!3rQA0IIJ!bYKtaHv-s5lTIsI1VR-IHA1Kccc1VokJCN-ecRMY3q0",
-  "apk_sha256": "89ebe7ce48086b085ce9c8f3bd1de5aee3ffa8dda4449b5ff485070ae7085193",
-  "changelog": "PUBLI ASISTENTE 0.7.1\n\n- Rediseño de la cabecera de inicio: logo más compacto, marco integrado y mejor alineación del nombre y subtítulo.\n- Corrección de márgenes edge-to-edge para evitar que la barra de estado se superponga al contenido.\n- Se conservan las funciones de grupos, tandas, frases, referencias, resultados y actualizaciones GitHub + MEGA.",
-  "signature": "WQJiMK3B3FbSNu7m4dOB6Tg9KmvCYsZAoZYUB1/RRQ2eq9pLUC9NddOyojCLHkHpb9mRVQywz7iqDO/Hu6gjuDIEMZtUGyB7VKOLnmPVB5qWJ8v55uaWBdFiHMQK7x81feN65fik+0IpJKsqHY57clvBi7jmNhSM3A7GPSbL5Qqvhz707zMUPuPc/UVcgeTT9SFSF4SqVTGawVhHybkyuKqxbdS0jNAiiI+dMPxVmfpDiFVnSC4F7/OxxDFnSey4YF84I04bXRrL5UQJCdiSXjBaFXQjP+3QjnfF0jIEkQxBDDojKIHOlW2gOIioVPcbyG/dByVv5E903KRlnYGMXoXMoLRqHFPVOMxJYC1pqq5mhxAipl1bGO3sfxrni6ylt25rQXkdI0Di9UhZxc5CWgJceq8mfv6+D+EbX93dEwjwz0eWBtEaQDY5rudQTpQH8/dbnNtnNuB8e+xJVyci+j4lyrZkxj9Yc4W5IpGd2/3LJE2QeOoPUqlBfNbO1r2m"
+  "version_name": "0.7.2",
+  "version_code": 13,
+  "published_at": "2026-12-17T04:05:54Z",
+  "apk_link": "https://mega.co.nz/#!f3QjVTrY!WuPmtwTgt27RkmQw1RwG024SUchrzj_Qz6Q31O88DHM",
+  "apk_sha256": "75d3bc344f6ff17f1e83799e950fd6a10f55ffde080af1dc4ca908aa0b2154fb",
+  "changelog": "PUBLI ASISTENTE 0.7.2\n\n- Corrección de descarga de APK desde MEGA: se solicita explícitamente una URL HTTPS mediante el parámetro SSL de la API.\n- Se rechazan URLs de descarga sin cifrar y servidores fuera del CDN oficial userstorage.mega.co.nz.\n- No se habilita tráfico HTTP global en la aplicación; se mantienen la verificación de firma RSA y SHA-256.\n- Se conserva el rediseño de cabecera de la versión 0.7.1 y todas las funciones de grupos, tandas, frases, referencias, resultados y actualizaciones GitHub + MEGA.",
+  "signature": "TEM9TS1V4FlwJGecIdhp4sSkxsGVYPq0KlS/CdkEgoBf+qJO12gFbWxC+/1VYzaZV7lfPQYcHoitwrtWQzYtPnQzxydVJJFY+JlRMr32i3VaPcYspaD8fpUTRjm3OuOlR42IQQ+U002KMwWAHctqdQ32wf7nOlCHoq8E+7f4frz/nKKlUcSPl2mbMy717O6oSuXlz7ejIPl7hyW9q+BlcZGOmy1CgLekYtp1WU6yDf6mUb+dD4i1QCVWHyYb7b29EvVvMDPgzozpvHj8DqZmJjK6Pvt6/YU6S4UQbyZ2COszjiWS8ohncRhsN3CUB3WGzGUrvSsjHpfv2toJzg6e7o1JL2DHxiqifyx5HKq56OhB7hHMulN/frerClnVqOAWrJcaOeDG4nPP7wabq6R21IGUZrRxU3jLNaztA1aen1MllccUQULN5kW1fVr2bhIKGHF0gYRH0Gu5QVP81rd5MDZPgrb4Gim4DxOtUEaDFj/OdEajV3Kcrscv++TcjGmo"
 }
