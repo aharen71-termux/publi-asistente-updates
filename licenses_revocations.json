@@ -1,8 +1,8 @@
 {
   "format": "PUBLI_ASISTENTE_REVOCATIONS_V1",
   "app_id": "com.aharen.publiasistente",
-  "revision": 12,
-  "generated_at": "2026-12-18T18:12:36Z",
+  "revision": 13,
+  "generated_at": "2026-12-18T18:16:33Z",
   "revoked": [
     {
       "license_id": "PA-000002",
@@ -15,5 +15,5 @@
       "revoked_at": "2026-12-17T16:08:03Z"
     }
   ],
-  "signature": "tPK6iNaGy0IdeaynaUxIb7yjuzGGiZfwIfZzpKoG/A4FqqELJw5djCTtBiZg1jrLOgDzRF3fQMwZZwCPuxtFagWlF3UPD2Z126jlpW27S7oUyQboqyRd/HeoxDF8n6pWJS3bmeF0vPH34fWQJDqeQIb3wYGF26lI5RQELWKJssrx8V59pvFIiEmtovca0isoCZc0DwuTrH4glTGJpMNsW8uWKAM2ogBP0W4wfKbPTk5OPVcH7c2yeAZ5KXcQujFBxoIj1zfp3Z+dPDknDBX64vUaMCNPYZecLGixmHroXXfucJqLNt8pXn49xbWVTSPQdhuutsud2JJSFcAf9kKp4IC9rcURZ1jf7myr5ZnOWDwsPByLhYlqL3tLqkOYZcVV/7eN9CYT44ykX/7kShbLorPW9m/bqXlw+YzrzvnySkBjLhC5w6n7IxDJ2HU5deDX6p1cAzwKaBO9eEm6ApcfEDW9rO4syEHlzKRjPg9aGQZoQEyEhdT8INCjDuHTDpQ3"
+  "signature": "LgGCfGgmykftAN8v5n/gBQPBTQ7JC2Ku2AfYLf5La2LosHE5/5hF+mBVngaKOy4dinVvMq5wroJR5N4/6IAXg6XbdLWVElbbpz/yg3I5PHnt0y78ZN8u1u1nltfVZHzxJdKRsHwwY8C1shm7MfGX/h+DoLZQ6OOvqQ+uaISADB5GL1vCM0xy/APpeXsHkg9kq1Oghc4EckFSb/kbe3/YWwT+OHClL95gI0sOsbodXlKaNchROGOIUCNrzoNz88W2LnDmyWHMZeMD+qzUZZoHmMCMXNzYPHwbVPGeqHr3kQWeIUn3FlE5kAFYgdCgVsAACse0Ny6TvO1WcRGg16cOa4jN+o/aRj4QGB27Bc2stGVX+urxhsFnCAlig60Pt3clSKyTV8JlmG4ZAV8ddtU99n0Y6ca8fdz5LtSBGGWrZKfLCRnWv8Lz83Rw0OIrBT96Z59iy7vku16t9VP12V01HGTfE3UsngRSdPTqeeH7U2j2tm4eyqCpJ2tr2v8WqqWF"
 }
