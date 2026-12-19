@@ -1,10 +1,10 @@
 {
   "app_id": "com.aharen.publiasistente",
-  "version_name": "0.9.17",
-  "version_code": 33,
-  "published_at": "2026-12-19T17:36:29Z",
-  "apk_link": "https://mega.co.nz/#!63hDxZKI!Xw5BCloS1Sx_1iwKv4doFmr-5xNU7Nd0KO5-u9lRuHk",
-  "apk_sha256": "ab50fa971074bb2fdb3732b5030bceeee9899c6a475c87f9ce30f89c75353ba4",
+  "version_name": "0.9.18",
+  "version_code": 34,
+  "published_at": "2026-12-19T18:08:40Z",
+  "apk_link": "https://mega.co.nz/#!WrhmwCbB!PFfz6i_-CQuVOM_oNyLZAmzBSvgyLlq8vn6OD3eC658",
+  "apk_sha256": "2874063d1fc6b2fab9b9bd259d7d2bebb086e9f1cce0ce2c4a9b899741ac5366",
   "changelog": "PUBLI ASISTENTE 0.9.17\n\n- Se revisa el catálogo completo de 8 colecciones y 440 frases.\n- Se renuevan los encabezados y llamadas a la acción para reducir repeticiones y dar mayor variedad a las publicaciones.\n- Se reescriben las 110 frases de las colecciones con 15 %, comunicando el beneficio de forma atractiva y condicionándolo a una campaña vigente y a la elegibilidad del paquete y domicilio.\n- Se actualizan referencias estacionales para Navidad y Año Nuevo, y se incorporan referencias contextuales a Hanal Pixán y festividades locales.\n- Se conservan los tokens dinámicos de paquete, modalidad, precio, descuento de lealtad, WhatsApp y nombre del asesor.\n- Se conserva el sistema de referencias, grupos, resultados, licencias y actualizaciones. No se modifican MainActivity.java ni build.sh.\n\nVersión: 0.9.17 (código 33).",
-  "signature": "Ee6mxIrdMw/Zf39ae4N5nUmujNM9e4a6JqSgGWIMwAMJ7g2TCk2Uzx2brY/GbWJtzwWSelAcVvoaQsQAjBm/UybzLAIEVnb+sWdpXfk5wWOIF/R9YgYamD5acY93NthBGgg+dACNXSs3knCYLJdOQs3mu3TFzyYW/uK3SsssCyIUsy8cpx/p1fLuMlEJVYG1FsMGXNvFaeRbXa04W3gBrIPcIyDfM3rQ3p/2VOiRp8kFHTjHB/mQ5WJzGykZ2LZS7lfGx5HNVoc1F0Wo63hETxfIVXfqEoORfrYIjN0VNvzniacnQnBuReLPk1T7o+HhMCw6CGjY8s3Xhk+0UsEiN4j1jOdgnFqlRbiAb1KuAEGVoMrYmUbXtlHW84SlWNFwWdyVog6jrSmmh4KT4leRlcUDtFa0gwwgmfbTkHgjLEmPnc37IveBbc2CYkOGAfLb8+PxHNItGfbuCM/rjDGEJGLA+cyE57l18/kOkKsDvXbm7SJusdZ+HEmQK3mQwVhi"
+  "signature": "pv57guwF9ybZu46Ew/CWBB2TcsQdLSR765ppI8i9xUESUr+HKPdbVzvaBGouiwiXXjVnXKtPc746K5nClXupfq4iw9mShq68NmP1FbJBMkIFhpqUUonIIgTOvzrKaEcT9qeiQuYHPyuFSFQgO7bjqcNLf/W77lpVUheChX09mLnz/0txa2Mg6szRaf0nesBXkjAp1bNRm1as9ddEW5l1kFvG8fGqcE2N/xXTBbTY5BDlxfzQDfuB4ho+Bzz02oCFsQtEXbuX7KRqZyVO8uQJbEVYz8RZQbSBIXH4jUq8FDtd2QswCZcqIw2y3hyA71J+7WEJvCwu+syz66m0iCtUadR8hrhRrcn+RBY267dIXUo+HFY21Xe819y+9swdIsF31JwubLXKsaW5CVjH2E6gnysykFHyjQsRED5QgNSjoutdbIlmOnq01P5FP7Xcw/NrsApRiAIT98M8GsTixuDuXFn6PY1JGu1C9HmkcCsN/tX1sbLzZjucHAIHzMuDnC2T"
 }
