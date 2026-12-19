@@ -1,10 +1,10 @@
 {
   "app_id": "com.aharen.publiasistente",
-  "version_name": "0.9.14",
-  "version_code": 30,
-  "published_at": "2026-12-19T05:27:53Z",
-  "apk_link": "https://mega.co.nz/#!eyY2DQCb!VGBj7DOQ9Fx-_VfgX6ScBWe4aEsP-v8haxPhRWR9oRE",
-  "apk_sha256": "1486d7a1bca37429fb588f05ab32a34cff20e5b6d929e8d27af2248978e0821e",
+  "version_name": "0.9.15",
+  "version_code": 31,
+  "published_at": "2026-12-19T06:05:45Z",
+  "apk_link": "https://mega.co.nz/#!brhAVQQD!KVj94kBIOfvfxOUZWQ0Y_yVDqfxjWWdG1IhvLVu_jp0",
+  "apk_sha256": "461dbacebc1eb71d2666a7d20651b0377ecffa80200ec1dcc3f156ed8866c2eb",
   "changelog": "PUBLI ASISTENTE 0.9.12\n\n- Se mejora el formulario de ajustes para que el teclado no cubra los campos; el contenido se desplaza y conserva visible el campo activo.\n- Se añade un precio mensual opcional para el sexto mes en adelante. Si se deja vacío, se conserva el mensaje genérico de descuento de lealtad.\n- El precio opcional se muestra solo cuando el asesor lo configura; la aplicación no calcula automáticamente el descuento.\n- Se conserva intacto el mecanismo de referencias de WhatsApp y el resto de los datos y funciones existentes.\n\nVersión: 0.9.12 (código 28).",
-  "signature": "UJth1QUGfFdsd7s62XUqN2ywC4nl4nTh234Ag+AQow9SuiLExcp4H2igpEkWOybXek9zWr7xMxSJn1hj3+Brm5P91c76LNY6Sg2cUvICW8/X+/HSf2QNktInpxpOUgByrs8gephUWwlevI1rFql8ld9TytFAzQQk5zGs48RJehlOFTSobzwVWdQLqP7qorVbuWJeF1+l03NUs+wJy2EllO5FYZXToEf9B4KI3MhnkiedU5pUbQn0q/0HctNR9Y0L2iwg/9MBJRLf2z43fxZqrzIpJpLhwgO8FJV92EMXKFRz4+36AlD0GszqeQQZdhkG90jL2ARDYUPDvdpilULfSwaFj19Kq5B2X13yoz35MZUZSWjKJ91U6HkC0z6SuyFY68S65O9HZt1U7tymwLSsC06mt8PLP1iPc1oNJbEsoFBbVYjHgiGwyyNUvgNypi6kU481KZ0m4jJKx0gdrK6aXxWaViE2lQHN+12qq0xTZRavexmZDV3ct9a1xQSnPoDW"
+  "signature": "IoeQcgDRfJ/ipnm7FM6YKzGlpcjH7QoJc76BiTTImrwdxtAz7dMhGZi9NdEK/qU28p4pH/yGlyCVTzFui4zhLV4grpP6Ieg/t6w36MM2NphP119zvh0NpHZkzfj5MKdfNScQWIL1pLw4CyruAekmCLygcKFQCp0q4UsKpFufjXpykW+a5ndO5kLbgkVT6TwISbLMGiEPVJ+95/uZ3Cafck0rvJeQ6TrWRkHFo6tEr4pnUooGY1xrmb5gJNv9t8SnwoW1SUI1c9KgG3HthTN4phUuQk5+QseCzh81cEp7jD+QkKRfM+YKmKdwaFqB9bK3O/FpRfRcFjT19Yp2WUNCZVtRbk5j2H/I+1AgoiqT4qfL5arUheba+iNh5obSOBWk2mk/EU6DCVWmAbaSwfZX/NlIk/qOkG4kZ3sUzr2vqWw2JXYa92MYbUxgktiaBQOitgnVekUizXhCGZN2X14d5fKsyCjzc9z+rlx+puY2NKYGvXB8MzJVIi6gwbLcrXjy"
 }
