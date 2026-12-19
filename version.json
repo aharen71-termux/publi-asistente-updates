@@ -1,10 +1,10 @@
 {
   "app_id": "com.aharen.publiasistente",
-  "version_name": "0.9.20",
-  "version_code": 36,
-  "published_at": "2026-12-19T19:45:55Z",
-  "apk_link": "https://mega.co.nz/#!3v5inTID!RwwDdSct2OnX9PUiP46BYwmejk5pn1kfoGVwdg-NNvw",
-  "apk_sha256": "e87c5d330c5c577e5e0ffd0c2303154878cf731a864dc13ae64a0ea713dd1c02",
+  "version_name": "0.9.21",
+  "version_code": 37,
+  "published_at": "2026-12-19T21:13:47Z",
+  "apk_link": "https://mega.co.nz/#!66wlGDbL!fXA4P1t2U4iXwEinReUMdlNny3ZRprP75bsSbWXYMjM",
+  "apk_sha256": "993995819565cde5f888ec4ec20eb1550030003f19f7be2d7241311b1e73ef56",
   "changelog": "PUBLI ASISTENTE 0.9.20 — RENOVACIÓN EDITORIAL DEL CATÁLOGO\nVersión Android: versionCode 36 / versionName 0.9.20.\n\n- Se revisaron y renovaron 440 publicaciones en 8 colecciones de 55 frases.\n- Los títulos, los desarrollos y las llamadas a la acción corresponden a la categoría seleccionada.\n- Buen Mes refuerza la línea de personas inconformes con su proveedor actual y que desean comparar otra opción.\n- Halloween, Hanal Pixán, Día de Muertos, Navidad y Año Nuevo tienen referencias estacionales claras.\n- Las colecciones 15 % añaden una llamada promocional natural, sujeta a zonas/domicilios y paquetes participantes.\n- Se conservaron los seis marcadores dinámicos y el formato de precio configurable.\n- No se modificaron licencia, activación, actualizador, compartir APK, grupos, referencias, historial ni resultados.\n\n---\n\nPUBLI ASISTENTE 0.9.19 — COMPARTIR LA APLICACIÓN INSTALADA\nVersión Android: versionCode 35 / versionName 0.9.19.\n- Se agregó en Más opciones «Compartir PUBLI ASISTENTE».\n- La función comparte una copia temporal del APK instalado y abre el selector nativo de Android.\n- No exporta licencia, grupos, resultados, historial ni ajustes privados.\n- Se conserva la firma del APK instalado y se evita compartir el APK base si la instalación está dividida.",
-  "signature": "h8lhUwrzUlFvAIQpE4Le2m0lTySaavhaWp0EHiEwH4IrL35vWN9KrYWDky1aChEb0nsOG2BByTorgAx9cp8YaP3GF/fSMvS8h744g28fVqOUGFzYsgsSI83/i+v5HIp0/1dpqSdLO+x9yV/7n1kCbuh8qdbdnhtTEPOVdXFfo7MR/GysJaHfL83wj1FpZxn1kJQ3LD6GfVoC2Odesj8oC0JMw8VrXBUv1I8Rj9p6fWMg7ayDbL8zsV8Ew3qVjwbk5agtGf0DA0EYUX1RsAf4Q4jpXqiIJR/VtVJTytLj0ocxHhueuGN+9Opt1ijAeWjwdTxi5r20ajed+cHtrE33RzCym8OP8pSAuW6fCsVTpjE1HS4CDtMRopGyjYlya6RToADyBheS9O/uXLkmXQ/TDwfLxoh8YPrjR380QV2rJJuhNrlCxcqOFge44ILiJC5uQmQ9TJN0KzXlTuXlW7PHsToSrYRTx9qZTxvQ7QJ9T2oHthD73y4tEoX5jc4oIGEj"
+  "signature": "Z2v08yMNEnH476My7hocvtzxWZD9YLt95pjmT6GwtGGvmxdpIa+8Prrs9eVkaHywJXud4Ya+BJ8xndN/xuhHHxZDAo0Dg6M7h0dwB47XPTD3844ZSKd8qis6cdAe4gakWXKGKf5XE60kepty9lIjzwYMK5l83ss/wgtgEHfblBZHYwwRQ9uTXLmPJPslMV44rYxtlyibQDucM6fSE65p9lEDgmK1nCjmg2/f9wOtOtDgqigqku5TQbC2vdRoDi0UXiawMwWA7wcQT2JyNNkg2nLele5hKecaMjANt53XgFIU/2P4WnRqaq3fV4haQe94Oi4mXtczAweo/rGAOjk+QBrtdTyPCLYiqlVp5/jyDSPMg70eYHkAp9D11XWh+d0armD7oUBtfoSQIOhQ0ADr1g4r3aKuIGzzIxQtlOj0liHpf08mK+DW7vwIxxfbDgeuQSIbX3JbV45RirYrBJxBV66VzH2htZI/pnSQlnGK6yQU/5x3rl/sZjKhJLklV8Bu"
 }
