@@ -1,10 +1,10 @@
 {
   "app_id": "com.aharen.publiasistente",
-  "version_name": "0.9.12",
-  "version_code": 28,
-  "published_at": "2026-12-19T04:53:11Z",
-  "apk_link": "https://mega.co.nz/#!2qQAERoL!Xsk1-1H2rqRXTpmD2exiJyQ487Zj4p2cH66ieZal5CM",
-  "apk_sha256": "57e6c1289e2cff7e4784f7943e17a585d4f641a8f094431d7ab12cfc2f3967b7",
+  "version_name": "0.9.13",
+  "version_code": 29,
+  "published_at": "2026-12-19T05:07:06Z",
+  "apk_link": "https://mega.co.nz/#!GzgjBbJS!XfUSpS4dpV4E6MQqJNPxA0-P9DgAvacsCUaMQ3eC6mM",
+  "apk_sha256": "4acc9052a60741cc022d08b39bdcf8ae808d7d95d110d7c854c96dc0c314e2fc",
   "changelog": "PUBLI ASISTENTE 0.9.12\n\n- Se mejora el formulario de ajustes para que el teclado no cubra los campos; el contenido se desplaza y conserva visible el campo activo.\n- Se añade un precio mensual opcional para el sexto mes en adelante. Si se deja vacío, se conserva el mensaje genérico de descuento de lealtad.\n- El precio opcional se muestra solo cuando el asesor lo configura; la aplicación no calcula automáticamente el descuento.\n- Se conserva intacto el mecanismo de referencias de WhatsApp y el resto de los datos y funciones existentes.\n\nVersión: 0.9.12 (código 28).",
-  "signature": "ngp4s8FVUzq70BJe6bJud3F6/YiDjT+jjLiqSjZEV4oIjWoYIJLuwE5o4Um7LouadBRBnnEfmhyYAAcRgAUQmDb/Wrtm96QfSPDrk6uEoM0t8U4whhq5f4Zu3aEmaTc0agAykJqX12KocNZ4/BjiMTunpB1D4J2bIczvKgKZaz35YYspiEnL5NI4sik1bjC9Y7tlRJllRsmRztqr+PaYYaBKIRAv6Qw/Mi2DeQ9/KiCazcp3/YF6kY53GePhoKEIzvquOS/rM+QnTVQNE/RjY0CjK6kKql0JkjxFj3LBHa7XBr8iGC8aAOD1Ds+1y0u0NMeP13hTy1SDfpRW2ajemt1o3t5Bn+2broyr3J7yMDpIz9cxk1KDfKbFV3errKgW5B1A5ijVOWtsvZrU9cmjHR/HgnUSVTt0M2jscQZcvyElo1qXXKmMQ3MKQ0pIar/oqMFKXLfvx51ZUcD4nQ7ZPOE4szdYI7wzRyl6uCX57c/614OP7xMMPKN0EZKPDl7b"
+  "signature": "HRcR3LbSWAcLPYZTR3b2sevJL0awrFcSWh3+yNKqGUKX9t/D2kmo3TQGl95TBCfoWK8i+xXURbKA7Zf8lVSztIxpn31aYyvMyi0BeB0p0L0Mb+kTXMCcS3lD8ox+e/XuMyXQQL5JC0sH0rkdxhiFahyPqsmf+RzrRz182a+Y0wtGOv7oYMMvSmhN4L9FYuu3vEkgSgZSQdygHygjxUkDvfCkpo7WZLM6TS5DusEFJomNpe4NOKv6iRyjtzni7nSD9CLEnGQ9VIS+4DL1cClHaIUJRofQs3y9iO11+aJHuhKs2a7JB5j6YBeK8YLY0Fc+XdgymMfdPI9yzCBZPjuXsJBKEi0D9CsaUiv8F0rm/cJAk9PExm+167/SNdqVMqyXssN9yNtP8VpKJdJ40esTpLsmkvKpxIEXtF7FAs67QIHMalnn52ASjjH6ZoJxEAmHpAFaVsIB+qOt9LpqSU9+98h0Bv8YvCNwMZI/5ZLAd0bSUWM1yyhyRbzDMesWirZu"
 }
