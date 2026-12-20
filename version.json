@@ -1,10 +1,10 @@
 {
   "app_id": "com.aharen.publiasistente",
-  "version_name": "0.9.30",
-  "version_code": 46,
-  "published_at": "2026-12-20T21:28:14Z",
-  "apk_link": "https://mega.co.nz/#!fjw0TRYC!KjsWjCz2ixnwQxkj228N2hkItzl24N-pzPJ7ofz9pes",
-  "apk_sha256": "b7ee68e8a1db44053fea46cce21f0db5cf72511de9387e7b25586679e5a8c191",
-  "changelog": "PUBLI ASISTENTE 0.9.28\nBiblioteca compartida de grupos con acceso por licencia.\n\n- Exportación desde el Centro del creador de un catálogo limpio que solo incluye ID, enlace y estado de cada grupo propio activo o en espera.\n- Distribución cifrada individualmente para cada dispositivo autorizado y manifiesto de acceso firmado.\n- Solicitudes de clave PA-GROUPREQ1 vinculadas criptográficamente a la licencia y al dispositivo.\n- Concesión, consulta y revocación del acceso desde Termux sin cancelar la licencia comercial ni cambiar el rol del usuario.\n- Sincronización de nuevos grupos sin reinstalar la APK ni usar archivos .pagroups.\n- Referencias, resultados, ventas, estados de trabajo e historial siguen siendo locales e independientes.\n- Los grupos compartidos se omiten al exportar .pagroups y se excluyen de las tandas cuando el permiso no está vigente.\n- Los grupos retirados del catálogo se conservan como registros locales, sin borrar referencias o historial.\n\nLa APK requiere compilarse desde Termux con el entorno y las claves habituales del propietario. No se incluye ninguna clave privada ni token.",
-  "signature": "OQumFNpsyTLfWGJgJ6mKc3OuKgmD2iTHqEmwDImBP+RD5WTKnP1fpNBdRAJP7BYdO+oEfoOdo53OalQN4INxAKeYGRS67AY58WTShnrCcuU/Wb5cgQYbc9z2ufGtoqD6lNQVY5mopsZOKO0LYDSjFWpHnNaIMV32vwI9PrAG1svEzteuLZtesGwUgsZi/7x0gw+TUNSKYifIYAL3dDMwgJOubBXdVe4mSkb0mc7W5WqjFT/p+ORPRZjB0IR+8Hc9K1J0UCuBnF9zFlmWc3n4VZIVfFq2btvzE6Dr6rixYCFM39Zh5Io+9vqcMpzOvkRjNH1kTmQyb+bvjVTxx2pFseHgMzyOEUaAeHsOfJbrxTsjH5yji2vPmvUSPWlZZ5I8pYm+hhCsl3JlleyRHvsMiwZcuUW+7rfa/3sY6Qox2syRN/0pLGtNmNOZr/PjrcUyMi4vV+n901PgTZ4p+8Sj3SZ+l2EKGxAON39NtiSqbd5eZ2RA7H6Uzd26lF3I8BS2"
+  "version_name": "0.9.31",
+  "version_code": 47,
+  "published_at": "2026-12-20T21:52:17Z",
+  "apk_link": "https://mega.co.nz/#!DjBWGSDK!ZHwFejptxxuSMpckr38HOCq6nCAJG9lRh3xcdPMXKJA",
+  "apk_sha256": "c2d7235d8a567eb737f04bb769c0b7333ce827d3f81a58729933875259ff292c",
+  "changelog": "PUBLI ASISTENTE 0.9.31 — Panel de inicio reconstruido\nDark Graphite Premium · Código 47",
+  "signature": "XSHeaoDZq6JVO7bYndNnhTC18yymife7zuWlhW0pXHlHjzXltUs6XmGn3BC0nbXrq5iknUvxyCnrVdR10P32Z9rxAJ4fble/H1ty5g5OkVP2pdT8Ta9ExyU8d2VSL6A15oTDV1E7SWgKrSbhRa2VW/L+1fFQXVw/vdgcAR8ecsbAZiJMFzH34Bs1lzBUcoSrze/+bPdDFrRBkzMbZLRTcRqMwyiGsFz55P+n2/GtrRGwNMpHyMWzhpa1/kw2+0G9qmcF2i2g2t0LFeHu5DrvwdknrWaKzzZSM8QaeAsTEPjzbdzsvHDc+BeS4jOkiSo0e+DoKTF7NzQxRbsU6XDiV+FNomKQHqEAcpq8J2W5QRdHAUF9Fcfyz12Wv6tmuma+MH8+gcLNfaW6BQ3wHVVHBbdF0MXwits8ignfZlU0p3fxQjFV2YRYohrHkFzXO8WBO1aiQoXWuj/5bQTuRlkRyhpf7S5MJrH0V10JoFVNRZEXXnPEsbxB4m4IGp8pAZxy"
 }
