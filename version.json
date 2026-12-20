@@ -1,10 +1,10 @@
 {
   "app_id": "com.aharen.publiasistente",
-  "version_name": "0.9.23",
-  "version_code": 39,
-  "published_at": "2026-12-19T23:50:29Z",
-  "apk_link": "https://mega.co.nz/#!GjJWAIBB!EnMc2wc4n_Zn912leU03ilNeKdBG6eCxXhBV8mddNwM",
-  "apk_sha256": "3e935571353562a9e98a363120bf0e7ac8d1d02778d8e3487f2d48c0d7be837f",
-  "changelog": "PUBLI ASISTENTE 0.9.23\n\nProtección de datos y respaldo integral.\n\n- La lectura del almacenamiento local ahora usa AtomicFile.openRead() para recuperar escrituras interrumpidas cuando sea posible.\n- La aplicación valida publi_data.json antes de cargarlo. Si falla, bloquea el guardado automático y ofrece recuperación en lugar de sobrescribir los datos con estructuras vacías.\n- Se conservan hasta tres instantáneas internas válidas; se crea como máximo una por día y otra antes de restaurar; la restauración guarda y valida primero el estado actual.\n- Nuevo menú Más > Respaldo y restauración para crear y restaurar archivos .pabackup.\n- Los respaldos incluyen grupos, referencias, resultados, historial, ajustes y progreso de frases, con validación SHA-256.\n- Las licencias, claves de dispositivo, claves privadas, tokens y credenciales de nube no se exportan ni transfieren. El .pabackup no está cifrado; consérvalo en privado.\n- Se conserva el actualizador existente y la compatibilidad de los datos de PUBLI ASISTENTE.",
-  "signature": "mLoDLHBD16+nclWezkilwsAN3A+LMhSUdomyZ8l1iy1QzIt0w/EHs8aGIRASbTolIYTo19BPVx1kT99UbP5PDLi0lhF2FhPLbkQbaSlvQ1GM8LSyxuW9bxKhaF1LygyjpJDM0pT+qONqY47N+nFAqUoX5Ml8Q9MBmlLo1YcI/gk11wEQsdKagJM54+3YZtIglOFu1pv+nO4e6Apf+z570Hk840XBt4+mvTGRmtdy9RcrBL0ET1UB4Ku/tMb07ym8kcf/3Mqa+r1KjEu1VeI5lIPYBhrWmvcmOOt6csj/dIOgOBFdxL282ek9vgc8iphjqkC66Jm10E0oqpxUL9IXO+svClxEXknif3m9A88r5q1gyDBCuT+L1DC3tpSdSn4G36sEN5ElT6HP1AmmTHLhccE1YYE+c0lYOs0M+LB45DE5JOwWmABe94/dp/E9uixGrnFZxnX+ze+N9z8pNN1AgKKitAZoRrTwRL2HgALQEXTC+AMhVtQI0KNzz/fZYIUd"
+  "version_name": "0.9.24",
+  "version_code": 40,
+  "published_at": "2026-12-20T00:15:13Z",
+  "apk_link": "https://mega.co.nz/#!bmBVWL4B!fbzzjiMj5mZKPJVZiXnUfHUJAL9RKJWgL056lbVFHEw",
+  "apk_sha256": "058a2cc44eceaef0f09cffb597ef5e8df27b481436edc02eaaed36d50801cd21",
+  "changelog": "PUBLI ASISTENTE 0.9.24 — Novedades e historial de versiones.\n\n- Aviso de bienvenida que aparece una sola vez después de actualizar.\n- Nueva sección permanente Más > Novedades con el historial de 36 versiones documentadas desde la 0.3.0.\n- Catálogo local novedades.json preparado para futuras versiones y disponible sin conexión.\n- El actualizador de GitHub/MEGA y las funciones existentes permanecen separados y sin cambios.",
+  "signature": "m+A3z8x+FaOL2zbFAS8Ngfv0/VAAUQ7a1CfNrAOBzPQjo7r9b4OXYrt6oF5nceC5AMjNCVJ9EvyVZuHLwjaNBbE09Xq4eGLIDCSY5NG4SeOtD0PMDJHQ/ys6uXwwl/hIGm+doMeNziOMi8dvQogpw/YMIyaPxFhSge0Aqv1kNOmr+huv6aPs5fdrWddo5Fs9TriY0MbBUYuLWRMu2YL6Op/6BXx2/Ipg0P9UZh5Vj3VtKXsyYQ9hmbd87jsB02kjwsuyQ13PpIVIbse9Dx+6ilF605KjkGmFNqev1kz1eHh3ncPQ8kgP0tJh9YhCSJfjrGPhmFoNbvkGtuvfO2vuH0ScpfjvVqckR0SUaJPbq9OYRrszhHgbfsojMtFNZmPQjSqMJNIQwJSUUlclx0zUP7gSxL09ARX4DuTt+ginpx8LXDcn9KvdhxHSx/Y/TjcFbwSNn4LzWZ6qjFDNCpmLBw5Qy+LF8+cKBQ7rhdVNzZewo2YjyblU0aqcOMe9fCQn"
 }
