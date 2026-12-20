@@ -1,10 +1,10 @@
 {
   "app_id": "com.aharen.publiasistente",
-  "version_name": "0.9.26",
-  "version_code": 42,
-  "published_at": "2026-12-20T01:01:55Z",
-  "apk_link": "https://mega.co.nz/#!67ZWDK6A!Mn_KxFB3m5ibLmNu0y0Vhhtjj5MiMXys89Y7FpsPRiQ",
-  "apk_sha256": "54a10e06cb43f3795baa268a3ff6d4c67f375f5bcec939ef2d159f8689aee61e",
-  "changelog": "PUBLI ASISTENTE 0.9.26 — CENTRO TÉCNICO DEL CREADOR\n\n- Se incorpora un Centro del creador de solo consulta, visible únicamente tras importar una autorización firmada desde Termux y vinculada al dispositivo.\n- El panel muestra versión, Android API, estado de la licencia del propio dispositivo, integridad del almacenamiento local, instantáneas privadas y marcas de tiempo de comprobaciones normales.\n- Se añade un resumen técnico copiable que excluye datos personales y datos de trabajo.\n- La autorización del creador usa una clave separada; su clave privada permanece en Termux y la APK contiene únicamente la clave pública.\n- La autorización técnica no concede, renueva ni sustituye la licencia comercial.\n- La emisión, renovación y revocación de licencias siguen en Termux.\n- No se consultan ni transmiten grupos, referencias, prospectos, ventas ni historial de otros dispositivos.\n- Se actualiza dinámicamente la versión mostrada en Acerca de.",
-  "signature": "pWafO35HTgJJChZM0GVBZB0DCGAOFkC1iuX/HCcFbS2/jaL/U6gxsJYJKkc81r91E5UKXl5W07inhTJvnTuRNI9TBRsgbZ9VJ6JtmkPF7ldZh+wpt+JpQsfDXiLLLsbxfK5AWQ4JdFiliDDCuAH1DenFm03iy12m6FPF3AjCrWOSds3IQLzzoiIXICtVdJSLW21VU9QSCIN42odtAG2nGXyRaRWFYlAsjUVXKjFW9S81x6y8TOvySL7xqUgck9siHpnm9GFf6hEH0hHXvEKTgiul9FLKFlJF1KCuVzI+JcdbJrO9yi61Dm7NJSNsdvGGbTVSZUqyDUM7QPdV6KG8oek3+RIflnGNnVfyMKC/tQJAHYi+AK4tqLjJwglvrGqK3+CB5ZmlsAdBhRjegQeuZGbq9rlRCtIEq1JUYG9w9yhnSU4BdktXvAAev1xSzWDrhRuZMEPsHqtY7fNnc0MceQg7mJCdiwNQMHjGzaNrgbb70CdBpNwH/z37komYQ7rx"
+  "version_name": "0.9.27",
+  "version_code": 43,
+  "published_at": "2026-12-20T01:19:57Z",
+  "apk_link": "https://mega.co.nz/#!Ty4WmBKQ!Nh1VJkFNAUaaDU4O8tw7AE5NNQwH03l4wl880Naa4X8",
+  "apk_sha256": "faf7df0574934e8f5c1281b8a7c5dcd9b5eef0fd018187056f196850b0ff04d0",
+  "changelog": "PUBLI ASISTENTE 0.9.27\nRoles de administrador y usuario administrados desde Termux.\n- Asignación, revocación y transferencia del rol administrador mediante comandos en Termux.\n- Manifiesto de roles independiente, firmado con la clave pública/privada maestra del sistema de licencias.\n- Sin importación .pacreator ni claves privadas técnicas separadas.\n- El Centro del creador sigue siendo un panel técnico local de solo consulta.\n- Las licencias comerciales y sus revocaciones mantienen su flujo actual.",
+  "signature": "pFYf2yp42U544Evz2MtZY8PXXvQJUqsdI1pPU9GCnTd18ERTax083TOV2J0odcebNOtrDqS/O+pnmCaGHgdrZu9gSESOazgY5Y0oC55SHuftAWcnEHeZFciswndW0rCYZkw87Z8rKRDWqNsVJvcWIykW7uKDXlz4RzVcmOLwrS8HYvOoykb2vPT0MxK7xx3x9Svu4u4CEsKOW6GbBUJLQJNQCucuGN1zg2DIcBAu2R6BtNCf+eb/xW7elrNxOhtQGOvucVnirPV1mUp5Zb32ao3rOMLixWsgexJC+0McYtDLsmoJJKelV5fX28Gec/zvplD15SKxvo+PxljFCsEwJNk8f0Lk/+UgNlEezKrbbcnGB0vBTJAV/cnp6iEeFTQNlXVhrwa2uVW/HlfTjGaWDhDJ2f0OJV6PXdbr8C2hHtdh2u2a9mi+Ezaut/DP22dIHgH0Li/LX4yNE3LKWSObL5oCz4NIybGMcheJIxFBhhtFFjGoLkJkqYUQHxx4sird"
 }
