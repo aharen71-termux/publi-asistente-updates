@@ -1,0 +1,16 @@
+{
+  "format": "PUBLI_ASISTENTE_ROLES_V1",
+  "app_id": "com.aharen.publiasistente",
+  "revision": 1,
+  "generated_at": "2026-12-20T03:17:05Z",
+  "roles": [
+    {
+      "license_id": "PA-000001",
+      "device_pub_sha256": "96358fcdb15d2667a30fb8c5f07b01dc28f88e32d5420d09c80b9771a1f78203",
+      "role": "admin",
+      "granted_at": "2026-12-20T03:17:05Z",
+      "expires_at": ""
+    }
+  ],
+  "signature": "QtfvMsUJpSd5dUqcBBKsA/xOyEipoUir79yNNEDU7rIt2GtNXp5GUAn/8PWUyoHne00YmPdWoejqGow9DHysje7HiluEN2HLG8O+VCsmFl7zq2O5prwspDbfaTgTN9TKscy2f9NVc21DP67t/kP6tjdwgomZmHwVVWOQFa8fSSOQjRxLKn+G+pUZ/rzBxyBBSyTRg0quFXdufcGhliKj2Ch+0F3VGU5BRPZ12RKV4qu+IYT5ar8X/3pfZ8SZDAKMrf49lEGig4ER5ek4rk+YJZ6N8V8rztpY4CllM54gxqmhXrz+YM+CjnZtHFxpwjVSr6Wp4FtBa6TK1c7joSBWZ3OqszfEsY/LxfkurKE6KstnOvLPA5r/FYFOkHJ4V03vl3PI1vGUJAA12eYEaJUlsGo1cmO8AAc8wKXIP2ZzOwqzQnibbJsfS6RA9Coi7gueLUS9Od6HD9YO7ddJAwBcWpYYIpqkpoEEwhgz9ftbYypoz2llTK+UvTP4O1QRxRSk"
+}
