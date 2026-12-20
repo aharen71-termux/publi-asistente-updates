@@ -1,10 +1,10 @@
 {
   "app_id": "com.aharen.publiasistente",
-  "version_name": "0.9.28",
-  "version_code": 44,
-  "published_at": "2026-12-20T17:47:21Z",
-  "apk_link": "https://mega.co.nz/#!LiAERJrD!ZDeL5RBy8fUsqXGH5StcBkHX7SlkU1yyFyBtDstrVIc",
-  "apk_sha256": "6a9310831189d8eefaa9118ea036ed8b1541580bb94f541d69c4630670f3f3c6",
+  "version_name": "0.9.29",
+  "version_code": 45,
+  "published_at": "2026-12-20T21:01:52Z",
+  "apk_link": "https://mega.co.nz/#!3ioG1Spa!EtcK5HDCCM6MzMdm30pmeR-BkTB1tpQh8L8xcZy2mHw",
+  "apk_sha256": "62b5006dad8d1a8aed4afc05b4f4fbf8cd43cab4093a83ee24286b7ff4c5528b",
   "changelog": "PUBLI ASISTENTE 0.9.28\nBiblioteca compartida de grupos con acceso por licencia.\n\n- Exportación desde el Centro del creador de un catálogo limpio que solo incluye ID, enlace y estado de cada grupo propio activo o en espera.\n- Distribución cifrada individualmente para cada dispositivo autorizado y manifiesto de acceso firmado.\n- Solicitudes de clave PA-GROUPREQ1 vinculadas criptográficamente a la licencia y al dispositivo.\n- Concesión, consulta y revocación del acceso desde Termux sin cancelar la licencia comercial ni cambiar el rol del usuario.\n- Sincronización de nuevos grupos sin reinstalar la APK ni usar archivos .pagroups.\n- Referencias, resultados, ventas, estados de trabajo e historial siguen siendo locales e independientes.\n- Los grupos compartidos se omiten al exportar .pagroups y se excluyen de las tandas cuando el permiso no está vigente.\n- Los grupos retirados del catálogo se conservan como registros locales, sin borrar referencias o historial.\n\nLa APK requiere compilarse desde Termux con el entorno y las claves habituales del propietario. No se incluye ninguna clave privada ni token.",
-  "signature": "IM2Cu9dDxADHeEWaSLtp0aJl0i8DZA/6R/PSll2nx+XgiEBgkrRL4tANb0N2BU8WazMJuNgmTXVk6gOUgMC4BmomzJ/FX4RUd5S1J7pAtqXHWdlPj5oeaqia1bcmAWLgyOr5r+BAa0ukr+8ITyBjWg3Q6QTqnRYMClS2L06qgRLV8Zqt2Px9QvJBDBIWxv0EdCM3pOmNL8GPpqWTe7xLSfar9Rw5SGxDlUpr7brjLQa6S/M2cXrOQxD3C80IUyTNmKOi2YPxTHHr5jv3ir1ps/LopNFWSSzQv7po8jWXQkcGDd0/7CndOcVDDBVQvxi5wchTQsFilclnU3yVQZ/m3swYmW+ohoyLDN250itfcI/Ieml0J7BJyeqdRgH5/4BYUM8IInzuJb17V3qf71xJgVUcwiYkHeNxol/WkmywpQ0XFbnz/M7Dvwrtde0wCYsY7ozCVS20p6RZN21tXn82195AUfv3bBRbNlF75+X4BzVi9mvnE7dHEW7dJL8yPRDT"
+  "signature": "eM/IKzvY71yc/lCQ1FeieyQ2sXWGwEx2FTOOzW9gKy1fOJGW1eTbxoub4lCt999k2r25Sf8w3Xs9LOE5vHIqhJru1sc0xa3gSAesCQXFMUtG03rQgfkkn9oQ8VNYFNs6wk5st7UAckgWCZRyf1OBvquyLrJ0+TqgrBxx7fmnQwRYlIQiejwxvX/YJWdu5XV5EwJh28yGcREwRSaN9PsMwXw2c3EhbUFF0YNLbG+vWgPzJJ71ITm/TirsqaAKMvSDJg8UntLMZKwzmTo2aa3gQ85j769mkZTyKrc36wKKkurqKPfDbpF526ixaftWgUieGXll5CHguXoh2/wej+Wz0mmftlZFbL6a0/ZqcLJdK5OEMQtH7M/k8qPtfA1ovSDXjC36zhIcojM8QQJCzPNj30zI0q2PUGismuLc/R4ar0qWgWM8mTlQ5j5TdtDHscJUSzhh8xErJbEeUn30V9LHnMEr9sVaAnQuGvwaVNfue5p75nFbL4TzAW7Ph1RkXq07"
 }
