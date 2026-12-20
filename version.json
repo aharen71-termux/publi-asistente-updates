@@ -1,10 +1,10 @@
 {
   "app_id": "com.aharen.publiasistente",
-  "version_name": "0.9.27",
-  "version_code": 43,
-  "published_at": "2026-12-20T01:19:57Z",
-  "apk_link": "https://mega.co.nz/#!Ty4WmBKQ!Nh1VJkFNAUaaDU4O8tw7AE5NNQwH03l4wl880Naa4X8",
-  "apk_sha256": "faf7df0574934e8f5c1281b8a7c5dcd9b5eef0fd018187056f196850b0ff04d0",
-  "changelog": "PUBLI ASISTENTE 0.9.27\nRoles de administrador y usuario administrados desde Termux.\n- Asignación, revocación y transferencia del rol administrador mediante comandos en Termux.\n- Manifiesto de roles independiente, firmado con la clave pública/privada maestra del sistema de licencias.\n- Sin importación .pacreator ni claves privadas técnicas separadas.\n- El Centro del creador sigue siendo un panel técnico local de solo consulta.\n- Las licencias comerciales y sus revocaciones mantienen su flujo actual.",
-  "signature": "pFYf2yp42U544Evz2MtZY8PXXvQJUqsdI1pPU9GCnTd18ERTax083TOV2J0odcebNOtrDqS/O+pnmCaGHgdrZu9gSESOazgY5Y0oC55SHuftAWcnEHeZFciswndW0rCYZkw87Z8rKRDWqNsVJvcWIykW7uKDXlz4RzVcmOLwrS8HYvOoykb2vPT0MxK7xx3x9Svu4u4CEsKOW6GbBUJLQJNQCucuGN1zg2DIcBAu2R6BtNCf+eb/xW7elrNxOhtQGOvucVnirPV1mUp5Zb32ao3rOMLixWsgexJC+0McYtDLsmoJJKelV5fX28Gec/zvplD15SKxvo+PxljFCsEwJNk8f0Lk/+UgNlEezKrbbcnGB0vBTJAV/cnp6iEeFTQNlXVhrwa2uVW/HlfTjGaWDhDJ2f0OJV6PXdbr8C2hHtdh2u2a9mi+Ezaut/DP22dIHgH0Li/LX4yNE3LKWSObL5oCz4NIybGMcheJIxFBhhtFFjGoLkJkqYUQHxx4sird"
+  "version_name": "0.9.28",
+  "version_code": 44,
+  "published_at": "2026-12-20T17:47:21Z",
+  "apk_link": "https://mega.co.nz/#!LiAERJrD!ZDeL5RBy8fUsqXGH5StcBkHX7SlkU1yyFyBtDstrVIc",
+  "apk_sha256": "6a9310831189d8eefaa9118ea036ed8b1541580bb94f541d69c4630670f3f3c6",
+  "changelog": "PUBLI ASISTENTE 0.9.28\nBiblioteca compartida de grupos con acceso por licencia.\n\n- Exportación desde el Centro del creador de un catálogo limpio que solo incluye ID, enlace y estado de cada grupo propio activo o en espera.\n- Distribución cifrada individualmente para cada dispositivo autorizado y manifiesto de acceso firmado.\n- Solicitudes de clave PA-GROUPREQ1 vinculadas criptográficamente a la licencia y al dispositivo.\n- Concesión, consulta y revocación del acceso desde Termux sin cancelar la licencia comercial ni cambiar el rol del usuario.\n- Sincronización de nuevos grupos sin reinstalar la APK ni usar archivos .pagroups.\n- Referencias, resultados, ventas, estados de trabajo e historial siguen siendo locales e independientes.\n- Los grupos compartidos se omiten al exportar .pagroups y se excluyen de las tandas cuando el permiso no está vigente.\n- Los grupos retirados del catálogo se conservan como registros locales, sin borrar referencias o historial.\n\nLa APK requiere compilarse desde Termux con el entorno y las claves habituales del propietario. No se incluye ninguna clave privada ni token.",
+  "signature": "IM2Cu9dDxADHeEWaSLtp0aJl0i8DZA/6R/PSll2nx+XgiEBgkrRL4tANb0N2BU8WazMJuNgmTXVk6gOUgMC4BmomzJ/FX4RUd5S1J7pAtqXHWdlPj5oeaqia1bcmAWLgyOr5r+BAa0ukr+8ITyBjWg3Q6QTqnRYMClS2L06qgRLV8Zqt2Px9QvJBDBIWxv0EdCM3pOmNL8GPpqWTe7xLSfar9Rw5SGxDlUpr7brjLQa6S/M2cXrOQxD3C80IUyTNmKOi2YPxTHHr5jv3ir1ps/LopNFWSSzQv7po8jWXQkcGDd0/7CndOcVDDBVQvxi5wchTQsFilclnU3yVQZ/m3swYmW+ohoyLDN250itfcI/Ieml0J7BJyeqdRgH5/4BYUM8IInzuJb17V3qf71xJgVUcwiYkHeNxol/WkmywpQ0XFbnz/M7Dvwrtde0wCYsY7ozCVS20p6RZN21tXn82195AUfv3bBRbNlF75+X4BzVi9mvnE7dHEW7dJL8yPRDT"
 }
