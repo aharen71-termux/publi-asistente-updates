@@ -1,10 +1,10 @@
 {
   "app_id": "com.aharen.publiasistente",
-  "version_name": "0.9.50",
-  "version_code": 66,
-  "published_at": "2026-12-24T07:31:05Z",
-  "apk_link": "https://mega.co.nz/#!P6gwjRYb!XuUlkQQpAohGP5qgTSE_tk8k450Gf1yRbjsakw8ZTyQ",
-  "apk_sha256": "e07fa521465fdfe784fb64a341238b074bf26c450480502726ff424e450434f3",
-  "changelog": "PUBLI ASISTENTE 0.9.50 — código 66\n\n- Las comprobaciones automáticas de nuevas versiones permanecen silenciosas: no abren ventanas de progreso ni mensajes cuando no hay una actualización disponible.\n- La búsqueda manual desde Actualizaciones conserva el indicador visible y los mensajes de resultado.\n- El Centro de actualizaciones presenta fecha de publicación, código y versión del paquete anunciado, interpretando la fecha ISO-8601 en la zona horaria local del dispositivo.\n- La descarga desde MEGA muestra progreso real en bytes y porcentaje, y distingue descarga, verificación SHA-256 y guardado del paquete.\n- Se conserva la verificación RSA del manifiesto, el host HTTPS permitido, el descifrado AES-CTR, el tamaño esperado, el límite máximo, SHA-256, el archivo temporal y FileProvider.\n- Se mantienen los métodos anteriores de descarga como sobrecargas compatibles.\n- No se modifican licencias, revocaciones, grupos, tandas, referencias, resultados ni servicio flotante.",
-  "signature": "nlVBjcoMCPLOrMpoJG6iL/5W8qLL9+9gu59WrLKSQJRF/VuGj26c6Xy58nIxU07y0/GSTfHzUDRO44fgSUtj7yWBDg1/q/zoT8gpgIu/t8lnIKzOX696RkW6gmZKd5f1V9twC622oAqLJE5Lq6mtTivw6I2X5dcJK0XY3WJUphgUFP6RnFBGTsJactT7RBqcOFmO+ZOpxnN9+OJCiud/vfliae1xpysfX0v1JCp52ouoLBgSBzgH6JKG3LTwCqEhfr4rZMHkvqOrYa9YfRrBK/dg9L3+XDib4MgyAZ2MI9WFxZog8Ggpeg4VLeetukelW2/XUD6Az1X3E7Ks0U9VwYwVRHFKYa+HvwHR7oomd/+YA5EH7T5fEOWZFh7BGLeRn6nfcztY9Wye/gMdLQSBk5ZCMN1qmvKdbRsHznJn62HMeqL/tB26wMen/9ARO/YPI4vDT8BoMwtbVchjPhBwyhI9nD04ypLZ5Z6jCemBO+OHjPv0GkwgBgt77zwR/d5A"
+  "version_name": "0.9.51",
+  "version_code": 67,
+  "published_at": "2026-12-24T19:01:57Z",
+  "apk_link": "https://mega.co.nz/#!SjgwGbSJ!JAWcewMPN0b6bTbh886hs0Kd31sIV9uq7YO5GOALH6w",
+  "apk_sha256": "970388cc983d2ff089a388b350cc456199f69e71a434d131fb94e2857c436e12",
+  "changelog": "PUBLI ASISTENTE 0.9.51 — código 67\n\n- Se incorpora un aviso automático compacto cuando hay una actualización oficial disponible.\n- El aviso automático se muestra como máximo una vez por día y por versión.\n- La fecha del aviso se registra al mostrarse; cerrarlo con «Más tarde», Atrás o tocando fuera no provoca que vuelva a aparecer ese mismo día.\n- El aviso presenta hasta dos mejoras breves del changelog.\n- La sección manual «Actualizaciones» conserva la búsqueda, la información completa y la descarga bajo demanda.\n- Se conserva el canal existente: manifiesto firmado en GitHub y paquetes APK verificados alojados en MEGA.\n- Se mantienen las funciones existentes de grupos, tandas, frases, referencias, resultados, licencias, sincronización y ventana flotante.\n- No se incorporan controles de simulación a la aplicación distribuible.",
+  "signature": "C5z9j+7WFqbe5gdMukGTFmrCfPIs+1yd2P71dZb8Yqtvy72jfzfkp5gd8Qd2u1zH6uKv2Zb88Asb7UzhZ7MnVb8IbC7eeMTW7RGgsHS08Z/yJQCigBGyfukCXBuBXRXey3UENGUevp0/i0XMRmoPrIyEu/Oh0HwdahnqVYiiG3SgHuJbHG1sSzOVzZvRx/soHAtKGpOobAc6oyHgw6evc5nM5oxqlP0YpjIh67ZL3I6SXkjmjm/BoykMmPp/oVPgXraXF/wLgNcn7xBq0rRaSSMkedHsIcA9WVYMyzVdzGBFOENl0La3iw8OzAnCHC/GIXcklt0IjAlwpx+Ny0UaXvAKl2NvOkUb1F1GCZdXi1pkNXpRjX3ABsdgEQYnPQi9FEaOGm3dNSZ+boG8dc6H/4ht7pryjNwdghpmlwstSHGCAlCixZuzXrsgP6K0KZBRdmN+vQfuxKEMHk3nDyk6mgj9Av5sdMZdOpgGT1QeJB6iwhDwqNnpb7xLkIh7f6E2"
 }
