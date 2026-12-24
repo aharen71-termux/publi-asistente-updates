@@ -1,10 +1,10 @@
 {
   "app_id": "com.aharen.publiasistente",
-  "version_name": "0.9.49",
-  "version_code": 65,
-  "published_at": "2026-12-23T23:44:21Z",
-  "apk_link": "https://mega.co.nz/#!ayBmjb5Z!B7vL8D-7txsR6JKxFcaLaTIHNfYk6_v_TNckdwjpijY",
-  "apk_sha256": "a04783324205ade90223434550179029f7bb362d22426602956b7ce687fca7e3",
-  "changelog": "PUBLI ASISTENTE 0.9.31 — Panel de inicio reconstruido\nDark Graphite Premium · Código 47",
-  "signature": "iNBjzv+vFY3ESrS5sblhJUDTKQEm5mIVzFcA1DDK5cdhbXmQqkXVAMy7dSv/i0z3/MqypzmNVZqf72GKxyJ9OhNKBlKr0nKynrQIzdjnT82exS9VEmzILE4y7oF0qyIQ46jcAET+HY3fvJoqiBM5wZb2yNw2fci2NYnLqjx8tKcCPiEdIS36vyyy+LpND4xxn7l5DJIwH7Yzm4Xf0ZrAVLqEItHiK+Rzstg6Y5f2+GFhUPfpuFSk8InGm3OKJYbC+I/AIqyoldkVi8hcSsa59iHVE8M9PHf2evodVQt2XR2DCNAs+5Q4noc7FwZCn1muETE2g5CnoaRpgqBziGBRRXMdxRs5o+4MVinHYcZlnzBKPTRDIoklzq2AXWZ1Ce3KG9Iind7C3p9Fp7XXxEGCkCzn/sszSlHvtbyRBoAOXYiuRIsgmOiWzpWXltIkJUKMaQ4JAhQNS+uhJASKMdMwEJLMKHeVOpYkI8TGj58RW2tbmiD/LVYvMb/dPc+b7dVZ"
+  "version_name": "0.9.50",
+  "version_code": 66,
+  "published_at": "2026-12-24T07:31:05Z",
+  "apk_link": "https://mega.co.nz/#!P6gwjRYb!XuUlkQQpAohGP5qgTSE_tk8k450Gf1yRbjsakw8ZTyQ",
+  "apk_sha256": "e07fa521465fdfe784fb64a341238b074bf26c450480502726ff424e450434f3",
+  "changelog": "PUBLI ASISTENTE 0.9.50 — código 66\n\n- Las comprobaciones automáticas de nuevas versiones permanecen silenciosas: no abren ventanas de progreso ni mensajes cuando no hay una actualización disponible.\n- La búsqueda manual desde Actualizaciones conserva el indicador visible y los mensajes de resultado.\n- El Centro de actualizaciones presenta fecha de publicación, código y versión del paquete anunciado, interpretando la fecha ISO-8601 en la zona horaria local del dispositivo.\n- La descarga desde MEGA muestra progreso real en bytes y porcentaje, y distingue descarga, verificación SHA-256 y guardado del paquete.\n- Se conserva la verificación RSA del manifiesto, el host HTTPS permitido, el descifrado AES-CTR, el tamaño esperado, el límite máximo, SHA-256, el archivo temporal y FileProvider.\n- Se mantienen los métodos anteriores de descarga como sobrecargas compatibles.\n- No se modifican licencias, revocaciones, grupos, tandas, referencias, resultados ni servicio flotante.",
+  "signature": "nlVBjcoMCPLOrMpoJG6iL/5W8qLL9+9gu59WrLKSQJRF/VuGj26c6Xy58nIxU07y0/GSTfHzUDRO44fgSUtj7yWBDg1/q/zoT8gpgIu/t8lnIKzOX696RkW6gmZKd5f1V9twC622oAqLJE5Lq6mtTivw6I2X5dcJK0XY3WJUphgUFP6RnFBGTsJactT7RBqcOFmO+ZOpxnN9+OJCiud/vfliae1xpysfX0v1JCp52ouoLBgSBzgH6JKG3LTwCqEhfr4rZMHkvqOrYa9YfRrBK/dg9L3+XDib4MgyAZ2MI9WFxZog8Ggpeg4VLeetukelW2/XUD6Az1X3E7Ks0U9VwYwVRHFKYa+HvwHR7oomd/+YA5EH7T5fEOWZFh7BGLeRn6nfcztY9Wye/gMdLQSBk5ZCMN1qmvKdbRsHznJn62HMeqL/tB26wMen/9ARO/YPI4vDT8BoMwtbVchjPhBwyhI9nD04ypLZ5Z6jCemBO+OHjPv0GkwgBgt77zwR/d5A"
 }
