@@ -1,10 +1,10 @@
 {
   "app_id": "com.aharen.publiasistente",
-  "version_name": "0.9.51",
-  "version_code": 67,
-  "published_at": "2026-12-24T19:01:57Z",
-  "apk_link": "https://mega.co.nz/#!SjgwGbSJ!JAWcewMPN0b6bTbh886hs0Kd31sIV9uq7YO5GOALH6w",
-  "apk_sha256": "970388cc983d2ff089a388b350cc456199f69e71a434d131fb94e2857c436e12",
-  "changelog": "PUBLI ASISTENTE 0.9.51 — código 67\n\n- Se incorpora un aviso automático compacto cuando hay una actualización oficial disponible.\n- El aviso automático se muestra como máximo una vez por día y por versión.\n- La fecha del aviso se registra al mostrarse; cerrarlo con «Más tarde», Atrás o tocando fuera no provoca que vuelva a aparecer ese mismo día.\n- El aviso presenta hasta dos mejoras breves del changelog.\n- La sección manual «Actualizaciones» conserva la búsqueda, la información completa y la descarga bajo demanda.\n- Se conserva el canal existente: manifiesto firmado en GitHub y paquetes APK verificados alojados en MEGA.\n- Se mantienen las funciones existentes de grupos, tandas, frases, referencias, resultados, licencias, sincronización y ventana flotante.\n- No se incorporan controles de simulación a la aplicación distribuible.",
-  "signature": "C5z9j+7WFqbe5gdMukGTFmrCfPIs+1yd2P71dZb8Yqtvy72jfzfkp5gd8Qd2u1zH6uKv2Zb88Asb7UzhZ7MnVb8IbC7eeMTW7RGgsHS08Z/yJQCigBGyfukCXBuBXRXey3UENGUevp0/i0XMRmoPrIyEu/Oh0HwdahnqVYiiG3SgHuJbHG1sSzOVzZvRx/soHAtKGpOobAc6oyHgw6evc5nM5oxqlP0YpjIh67ZL3I6SXkjmjm/BoykMmPp/oVPgXraXF/wLgNcn7xBq0rRaSSMkedHsIcA9WVYMyzVdzGBFOENl0La3iw8OzAnCHC/GIXcklt0IjAlwpx+Ny0UaXvAKl2NvOkUb1F1GCZdXi1pkNXpRjX3ABsdgEQYnPQi9FEaOGm3dNSZ+boG8dc6H/4ht7pryjNwdghpmlwstSHGCAlCixZuzXrsgP6K0KZBRdmN+vQfuxKEMHk3nDyk6mgj9Av5sdMZdOpgGT1QeJB6iwhDwqNnpb7xLkIh7f6E2"
+  "version_name": "0.9.52",
+  "version_code": 68,
+  "published_at": "2026-12-24T19:49:32Z",
+  "apk_link": "https://mega.co.nz/#!rjYmnRrJ!PNaiawPXfh2hGzYowH5HFEopfI02C-Uww1XjavhrkAU",
+  "apk_sha256": "4b62678399aa3ea045d93edca51f7a09633d9e2b3f9811346bd6f23cd79aaf0d",
+  "changelog": "PUBLI ASISTENTE 0.9.52 — código 68\n\n- El aviso de nueva versión incorpora un icono vectorial de nube con flecha de descarga, dibujado para integrarse con los tonos rubí, violeta y plata de PUBLI ASISTENTE.\n- El icono aparece tanto en el aviso automático diario como en la confirmación manual de una nueva versión.\n- Los cuadros informativos ajustan su altura al contenido: los mensajes breves ya no reservan un bloque vacío de 190 dp.\n- Los changelogs extensos mantienen desplazamiento vertical dentro de un área con altura máxima adaptada a la pantalla.\n- Se conserva el registro del aviso automático por día y versión, así como las acciones «Actualizar ahora» y «Más tarde».\n- Se mantiene sin cambios la descarga desde MEGA, la validación SHA-256, la firma RSA del manifiesto, el FileProvider y la instalación controlada por Android.\n- No se modifican grupos, tandas, frases, referencias, resultados, licencias, sincronización ni ventana flotante.",
+  "signature": "OFYDYrsyXRMxtRh8Ql6HyxOruSXagze15luXI8afKhXv0XvbLjzcQWmB4fcToCs2R3fmIXsPbnRmJq3DvlxRfrDKRkD0izXMLX+fFAwkOetXjguPzAtSECKVSTh1J2qUHvckpiKmSj6VbcLn4Zi39OWUWQCPtRx6ywRleBdQp1+LX5v7tm0AYebakHej53Fmi0q1bL/wReR8Y7U663dG5W5gZYd+GnjWWZDxjpi/6/iqeY/nrCe1wT47WpxmIRO/Ms/waEqsEPl0TICvcGY8rwL6HGwH5tvivmjg82Z5teKFbnlRc8ACpCOvxiHj74O3uQRdZWxehrblO62klB7ohBSowdGBS2rHD5+DCjtxeMLEQhHO4Ohf803hQWa3fliW6obt//1OfL6VGSRpLM7vMqNxxNFYtxyFauVy+gT9TJ52CpIuknnaruKvaINBNkX3jb1xwZbxl8irdKpiXktzNlkyzJA1MqTS5ZcI3rL027FPY/Imgf/NdNJKnVyXKxcH"
 }
