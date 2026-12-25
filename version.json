@@ -1,10 +1,10 @@
 {
   "app_id": "com.aharen.publiasistente",
-  "version_name": "0.9.58",
-  "version_code": 75,
-  "published_at": "2026-12-25T07:09:52Z",
-  "apk_link": "https://mega.co.nz/#!rnxDBDpQ!AYu7cjfICDjzqYI3XbEm2jExm3N9ZpYRwplYnE__pXQ",
-  "apk_sha256": "de6744f3f01baf783a82b65abf59c33671e5cb21736a59f1d42315a6f24b45ff",
-  "changelog": "PUBLI ASISTENTE 0.9.58\n\n- Recordatorio de actualización con icono vectorial de descarga, en sustitución del símbolo de recarga.\n- Cápsula de actualización más compacta.\n- La cápsula solo se muestra mientras PUBLI ASISTENTE está en primer plano; se oculta al salir de la aplicación.\n- La notificación normal de Android permanece y permite volver al Centro de actualizaciones.\n- La ventana flotante de publicación y sus controles, menú radial y temporizadores quedan preservados.\n- No se ejecutan cambios de licencias, revocaciones ni administración.",
-  "signature": "BhtErn0Ed6cCIBDl9gmYiKdQztzfFFy1M9tSF9Y5WzUcgxhLQcQRSKXmlGcZOERaE5GqJqHlLmbdiKTJJ7rGBRVn+Ek0gAUvAHeco1M1jNFI5YoJXtvHkDNiSaILXokMRuzz3MlzyF0sI4L5PaVVGiYt89BR3MFRdELo1MPa28+NZ6xMeh8L6nt2Uwa6iQNODohjzUvpCC92qwP4x1fY9n/I4C1k8nuqN/sKtphxpUCcd8qjP7AB93NXMfeMv1WBrFmX21O4dhteIZDygrvTM8sH14bFSIbyehYkE+sJESUUhPb0jCQngd3Mjkk1LJnV63AdPp/A0qVy3MCrcMrj2C83CvpXV7E+KMlf7T9sbv/iqRpG8F4rmk2J3LRxdHhSjaapYMb32Np0BbwufY1LQVIR23IhgDn0aFVxCcACcXKW+dIKu8HRgBorgG6TbQMZPdmwpC7So46SmFL+rYGjgylSPxG2rmHAfpNfsy7s/5TmhkPof+siIal5Spd6MIUY"
+  "version_name": "0.9.59",
+  "version_code": 76,
+  "published_at": "2026-12-25T19:20:01Z",
+  "apk_link": "https://mega.co.nz/#!jj5TTbwD!bW6elSX80jv6kH0WMwSXjmIoe1YlMeK6178WRDcSDpg",
+  "apk_sha256": "829ce4859111055b4f00c51b9e525779376555a53a1e2d29b012ccb6d05920aa",
+  "changelog": "PUBLI ASISTENTE 0.9.59\n\n- La tarjeta principal del Centro de actualizaciones muestra la fecha y hora oficial de publicación de la versión instalada.\n- La hora procede de published_at en el manifiesto oficial firmado y se presenta en la zona horaria local del dispositivo.\n- Si la fecha todavía no está guardada, la aplicación consulta el manifiesto y verifica su firma antes de mostrarla.\n- Si no se puede verificar, no se inventa una fecha ni se sustituye por la fecha de instalación.\n- Se conservan la bienvenida, el historial, el recordatorio flotante de actualización y la ventana flotante de publicación sin cambios funcionales.\n- No se modifican licencias, revocaciones ni administración.",
+  "signature": "qxV08n9qyxR2Lu8ennB8zjzsX54nlC9xzAAogpRLaQC+UV9vUMLxnUS2uBnLN2et+B32F64qPLhkD/oexChwDkLWg0wu7MqmvikBJ6JdrMS3jSQVo8tlhg62l4wsOfyO9XtEtmJ4Ay7e6e8suerASXvl5zjYu2pDuNrRDj4VYPbw8GhwEiwRF/r0SeQKBtYaENyTlx9G0GV+ckYyGBRClNOmD7pcKHFHhlpjP0eyKm0Q1APMwGhWJmeZ7zQMCa5FpuD9fDiY8y4bnR9y8toRFEhTLI1DFYq/MpE+z7P6+vMD16OlOQT9ml0atWnTnoqOKD+v5nBuTPBTSMHF9zXFwHIpQnjQ4zwqQ3WPjaQnVlqYKxEFSHkdvKK6vJ3HkJmt1dOJNdeAb+yPYcY8fl6czOR9hKD9bI1k/7/zW5wXNz24gPVO+6hh9CzuMWFCN9ycLnsUr7NOCuZyyiorsOAt66oIqof+3fGilqRpgLcosVSbW5X6d1JHx5+hKDCd6X8B"
 }
