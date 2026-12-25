@@ -1,10 +1,10 @@
 {
   "app_id": "com.aharen.publiasistente",
-  "version_name": "0.9.56",
-  "version_code": 73,
-  "published_at": "2026-12-25T06:27:36Z",
-  "apk_link": "https://mega.co.nz/#!OyogyZbK!fDvC2kSdoYNkud9tA4jU4Cw5stFcmXXbMQkzPjcuCLo",
-  "apk_sha256": "71a8d4c6409cf2a542ced0a67736fd8ff1e77d27d31c4f90a5bfbd3705bbfe98",
-  "changelog": "PUBLI ASISTENTE 0.9.56\n\n- La bandeja de la burbuja circular incorpora cuatro acciones rápidas: confirmar publicación, pausar, poner el grupo actual en espera y eliminarlo con confirmación.\n- Las ventanas compacta y expandida incorporan las acciones de poner en espera y eliminar, conservando copiar, abrir, saltar, confirmar y pausar.\n- Poner un grupo en espera lo excluye de la tanda y conserva su ficha, referencia e historial; no se registra como publicación exitosa.\n- Eliminar un grupo reutiliza el archivado existente de referencias e historial.\n- Al posponer una actualización, queda una cápsula flotante discreta y movible que abre directamente el Centro de actualizaciones.\n- El recordatorio permanece hasta instalar la versión pendiente y se puede cerrar automáticamente cuando ya no existe una actualización posterior.\n- Se reduce el tamaño máximo de la ventana expandida y se corrige la posición guardada de la burbuja cuando se arrastra la bandeja de acciones.\n\n- Menú radial compacto de cuatro acciones alrededor de la burbuja circular.",
-  "signature": "k0h3zz/VVIZRCTtsl9GViRueNlk3QOXT/t9XdVHE4onk5OCbu6u2k9ukIgAXEFyoHNkvB+ieVjy2+hRX1LnulnphckoXSyRPM8JpUYGHNKVqASluEQiD28+fcvcJdIPeNstrz0TYbYlNNE8iAfbQCG+G64/OPONyzZ+qp34bpfgtmGJfqApf4gQwT5lTefaiO5+Z1UFYJnMHSJ8FVX5ZS5H+dpYa8SWaHUWXw8fUZpB2AxUbHXf6F+XaJAnkRzz6Q7BMrZYDF4UEw8BJS852Ux9x4m9PcP8Fu4d2a5YuQjRSewAqdGrE0yKDQ6bEcW0yFmoSUd9ngu41RGwxdT1U1qLYUdjYkHmLC2ZiIF36SEmF+mVbds3a82qRCpOnHUpKsPl94LMtJKykqBTnvkn3VSnL96cxthNP/mAmRH92O/ahq//tLOuYQXLodS6DUHJcMBwHuuqWLGaeoflPm7BcONl+CZAV5x6RfHRgZnuoCZUQ3GDV5qPZeecSEe3F9UIw"
+  "version_name": "0.9.57",
+  "version_code": 74,
+  "published_at": "2026-12-25T06:51:32Z",
+  "apk_link": "https://mega.co.nz/#!znxlzZRK!TaCTyR19-cfApaXkD147tUIQNHo3Dhfc9OZdE2iLhcA",
+  "apk_sha256": "700725edfe8e7756e54e06d0025ebb0779de5c381ca599dff5321d003874cc67",
+  "changelog": "PUBLI ASISTENTE 0.9.57\n\n- Fecha y hora oficial de publicación en el aviso automático de nuevas versiones.\n- Conservación de la fecha/hora firmada para mostrarla después de instalar.\n- Bienvenida posterior a la instalación con la misma fecha y hora oficial.\n- Recuperación verificada de la fecha oficial para instalaciones manuales.\n- Corrección del catálogo de novedades para 0.9.56 (code 73) y 0.9.57 (code 74).\n- Se conserva el menú radial de cuatro acciones y el recordatorio flotante discreto de actualización pendiente.",
+  "signature": "JEx4OM9/zyNzRKCdH7JM2Wy6SNxxI+y7kebPIfQaL7kLtp55Oob7nSL3gPuKGSr3vPdTGd5KVfrAfWA0QY/G9m08s7MMhZJEy6AkRLN6Cj3n5XsEy5F8WTaReU4BhxF5QHNwn52a8JCpVIgstos6mX5pBeOZm7EgEe8qR/Rr9wNS+WgtRbGajxTBMNcCm8ifBetr1TW6t/1J6wP4T7e2rfvfdaAyn2hhZqcKVzmpaJUdLqeO/pTzLQGmdecN81uqqDt18zpGxlHTu3yFyvXyrUDLqq/XvdPLh+re23vClJSklaBjI6uNSGBP8TpwMNqmu2cScHq/DdvdjajfOE9fGVXJYPpwroB6GkpTQNVQxfNrlzKzwpfO+pcy0NdFuU9L78QC4im0FywdfW4VLI+Y1mu7s8EUUlO8URlQ7ZDFyU8QmV/66HCgUKbqhDcHmKKGq/CKMYA3SseNlFSL2YmMXXvO7vOCyuw29k133nR8C1gwDC4xOTcvYsEX9gt6HSf7"
 }
