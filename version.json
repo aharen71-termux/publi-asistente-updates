@@ -1,10 +1,10 @@
 {
   "app_id": "com.aharen.publiasistente",
-  "version_name": "0.9.57",
-  "version_code": 74,
-  "published_at": "2026-12-25T06:51:32Z",
-  "apk_link": "https://mega.co.nz/#!znxlzZRK!TaCTyR19-cfApaXkD147tUIQNHo3Dhfc9OZdE2iLhcA",
-  "apk_sha256": "700725edfe8e7756e54e06d0025ebb0779de5c381ca599dff5321d003874cc67",
-  "changelog": "PUBLI ASISTENTE 0.9.57\n\n- Fecha y hora oficial de publicación en el aviso automático de nuevas versiones.\n- Conservación de la fecha/hora firmada para mostrarla después de instalar.\n- Bienvenida posterior a la instalación con la misma fecha y hora oficial.\n- Recuperación verificada de la fecha oficial para instalaciones manuales.\n- Corrección del catálogo de novedades para 0.9.56 (code 73) y 0.9.57 (code 74).\n- Se conserva el menú radial de cuatro acciones y el recordatorio flotante discreto de actualización pendiente.",
-  "signature": "JEx4OM9/zyNzRKCdH7JM2Wy6SNxxI+y7kebPIfQaL7kLtp55Oob7nSL3gPuKGSr3vPdTGd5KVfrAfWA0QY/G9m08s7MMhZJEy6AkRLN6Cj3n5XsEy5F8WTaReU4BhxF5QHNwn52a8JCpVIgstos6mX5pBeOZm7EgEe8qR/Rr9wNS+WgtRbGajxTBMNcCm8ifBetr1TW6t/1J6wP4T7e2rfvfdaAyn2hhZqcKVzmpaJUdLqeO/pTzLQGmdecN81uqqDt18zpGxlHTu3yFyvXyrUDLqq/XvdPLh+re23vClJSklaBjI6uNSGBP8TpwMNqmu2cScHq/DdvdjajfOE9fGVXJYPpwroB6GkpTQNVQxfNrlzKzwpfO+pcy0NdFuU9L78QC4im0FywdfW4VLI+Y1mu7s8EUUlO8URlQ7ZDFyU8QmV/66HCgUKbqhDcHmKKGq/CKMYA3SseNlFSL2YmMXXvO7vOCyuw29k133nR8C1gwDC4xOTcvYsEX9gt6HSf7"
+  "version_name": "0.9.58",
+  "version_code": 75,
+  "published_at": "2026-12-25T07:09:52Z",
+  "apk_link": "https://mega.co.nz/#!rnxDBDpQ!AYu7cjfICDjzqYI3XbEm2jExm3N9ZpYRwplYnE__pXQ",
+  "apk_sha256": "de6744f3f01baf783a82b65abf59c33671e5cb21736a59f1d42315a6f24b45ff",
+  "changelog": "PUBLI ASISTENTE 0.9.58\n\n- Recordatorio de actualización con icono vectorial de descarga, en sustitución del símbolo de recarga.\n- Cápsula de actualización más compacta.\n- La cápsula solo se muestra mientras PUBLI ASISTENTE está en primer plano; se oculta al salir de la aplicación.\n- La notificación normal de Android permanece y permite volver al Centro de actualizaciones.\n- La ventana flotante de publicación y sus controles, menú radial y temporizadores quedan preservados.\n- No se ejecutan cambios de licencias, revocaciones ni administración.",
+  "signature": "BhtErn0Ed6cCIBDl9gmYiKdQztzfFFy1M9tSF9Y5WzUcgxhLQcQRSKXmlGcZOERaE5GqJqHlLmbdiKTJJ7rGBRVn+Ek0gAUvAHeco1M1jNFI5YoJXtvHkDNiSaILXokMRuzz3MlzyF0sI4L5PaVVGiYt89BR3MFRdELo1MPa28+NZ6xMeh8L6nt2Uwa6iQNODohjzUvpCC92qwP4x1fY9n/I4C1k8nuqN/sKtphxpUCcd8qjP7AB93NXMfeMv1WBrFmX21O4dhteIZDygrvTM8sH14bFSIbyehYkE+sJESUUhPb0jCQngd3Mjkk1LJnV63AdPp/A0qVy3MCrcMrj2C83CvpXV7E+KMlf7T9sbv/iqRpG8F4rmk2J3LRxdHhSjaapYMb32Np0BbwufY1LQVIR23IhgDn0aFVxCcACcXKW+dIKu8HRgBorgG6TbQMZPdmwpC7So46SmFL+rYGjgylSPxG2rmHAfpNfsy7s/5TmhkPof+siIal5Spd6MIUY"
 }
